@@ -1,0 +1,25 @@
+Date,Action,SamAccountName,Department,PerformedBy,GroupsRemoved
+2025-12-10,Onboard,dking,Events,IT Intern,
+2026-01-11,Offboard,lking,Events,IT Intern,No
+2026-01-16,Offboard,odavis,Policy,IT Intern,No
+2026-02-22,Onboard,adavis,Membership,IT Intern,
+2026-02-24,Onboard,lbrown,Policy,J. Chen,
+2026-03-10,Offboard,dking,Events,IT Intern,Yes
+2026-03-12,Onboard,lwalker,Legal,A. Rivera,
+2026-04-02,Onboard,dclark,Membership,J. Chen,
+2026-04-12,Offboard,snguyen,Communications,IT Intern,Yes
+2026-04-26,Onboard,lwilson,Policy,J. Chen,
+2026-05-02,Offboard,sdavis,HR,A. Rivera,Yes
+2026-05-17,Onboard,hgarcia,IT,A. Rivera,
+2026-05-29,Onboard,khall,HR,J. Chen,
+2026-05-29,Onboard,dgreen,Events,J. Chen,
+2026-05-31,Offboard,bwright,Communications,A. Rivera,Yes
+2026-06-23,Onboard,jlewis,Policy,M. Okafor,
+2026-07-02,Onboard,dmartinez,Legal,M. Okafor,
+2026-08-06,Onboard,eclark,Legal,M. Okafor,
+2026-08-21,Onboard,rgreen,Membership,J. Chen,
+2026-08-24,Onboard,dsmith,Events,J. Chen,
+2026-10-03,Offboard,rhill,Communications,A. Rivera,No
+2026-10-17,Offboard,obrown,Policy,IT Intern,Yes
+2026-11-02,Offboard,phall,HR,A. Rivera,Yes
+2026-11-11,Offboard,eking,Membership,IT Intern,No
