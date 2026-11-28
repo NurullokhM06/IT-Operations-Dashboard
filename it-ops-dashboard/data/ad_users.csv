@@ -1,0 +1,121 @@
+SamAccountName,DisplayName,Department,Enabled,Created,LastLogonDate,PasswordLastSet,PasswordNeverExpires,MemberOf
+jpatel,Jordan Patel,Communications,True,2019-03-19,2026-11-10,2026-06-14,False,GRP-Communications;GRP-AllStaff
+msmith,Maria Smith,Finance,True,2019-10-19,2026-11-07,2026-10-21,False,GRP-Finance;GRP-AllStaff
+tmartinez,Tyler Martinez,Legal,True,2025-11-19,2026-11-10,2026-07-11,False,GRP-Legal;GRP-AllStaff
+aclark,Andre Clark,HR,True,2019-11-14,2026-06-14,2026-11-06,False,GRP-HR;GRP-AllStaff
+jwalker,Julia Walker,IT,True,2019-09-02,2026-11-22,2026-06-08,True,GRP-IT;GRP-AllStaff;Domain Admins
+swilson,Sofia Wilson,HR,True,2019-09-05,2026-11-16,2026-09-30,False,GRP-HR;GRP-AllStaff
+onguyen,Olivia Nguyen,Communications,True,2024-09-13,2026-11-22,2026-07-17,False,GRP-Communications;GRP-AllStaff
+sbrown,Sofia Brown,Finance,True,2022-12-07,2026-11-22,2026-06-02,False,GRP-Finance;GRP-AllStaff
+mclark,Maria Clark,IT,True,2022-05-31,2026-11-20,2026-11-21,False,GRP-IT;GRP-AllStaff;Domain Admins
+jyoung,Julia Young,HR,True,2020-03-19,2026-11-20,2026-10-25,False,GRP-HR;GRP-AllStaff
+mlewis,Marcus Lewis,Communications,True,2020-11-12,2026-11-18,2026-06-23,False,GRP-Communications;GRP-AllStaff
+phall,Priya Hall,HR,False,2024-01-27,2026-01-24,2026-05-16,False,
+alopez,Aisha Lopez,HR,True,2025-05-21,2026-11-09,2026-11-04,True,GRP-HR;GRP-AllStaff
+lmartinez,Leah Martinez,HR,True,2023-04-05,2026-11-09,2026-11-25,False,GRP-HR;GRP-AllStaff
+klewis,Kevin Lewis,Policy,True,2025-06-27,2026-11-19,2026-11-17,True,GRP-Policy;GRP-AllStaff
+jlewis,Julia Lewis,Policy,True,2026-06-23,2026-11-12,2026-10-11,False,GRP-Policy;GRP-AllStaff
+dking,David King,Events,False,2025-12-10,2026-10-03,2026-07-15,False,
+mgreen,Megan Green,Finance,True,2022-08-07,2026-11-25,2026-10-13,False,GRP-Finance;GRP-AllStaff
+lwright,Luis Wright,Policy,True,2022-11-03,2026-11-15,2026-08-09,False,GRP-Policy;GRP-AllStaff
+jlee,James Lee,IT,True,2025-01-08,2026-11-07,2026-08-12,False,GRP-IT;GRP-AllStaff;Domain Admins
+cnguyen,Chloe Nguyen,Membership,True,2023-08-03,2026-11-20,2026-11-11,False,GRP-Membership;GRP-AllStaff
+mpatel,Michael Patel,Membership,True,2019-10-29,2026-11-16,2026-06-02,False,GRP-Membership;GRP-AllStaff
+mwalker,Maria Walker,Finance,True,2025-03-12,2026-11-13,2026-11-02,False,GRP-Finance;GRP-AllStaff
+pmartinez,Priya Martinez,Communications,True,2022-12-08,2026-11-17,2026-05-17,False,GRP-Communications;GRP-AllStaff
+jdavis,Julia Davis,Legal,True,2020-05-31,2026-11-27,2026-07-14,False,GRP-Legal;GRP-AllStaff
+mmartinez,Marcus Martinez,Membership,True,2025-09-02,2026-11-23,2026-09-04,False,GRP-Membership;GRP-AllStaff
+mhill,Maria Hill,Policy,True,2025-04-04,2026-11-08,2026-11-23,False,GRP-Policy;GRP-AllStaff
+rbrown,Ryan Brown,Communications,True,2019-06-26,2026-04-14,2026-08-11,False,GRP-Communications;GRP-AllStaff
+ohill,Omar Hill,Legal,True,2021-02-03,2026-03-04,2026-09-11,False,GRP-Legal;GRP-AllStaff
+smartinez,Sofia Martinez,IT,True,2022-05-14,2026-11-18,2026-05-15,False,GRP-IT;GRP-AllStaff
+tpatel,Tyler Patel,IT,True,2019-08-16,2026-11-10,2026-10-02,False,GRP-IT;GRP-AllStaff
+llopez,Luis Lopez,Policy,True,2024-12-25,2026-11-26,2026-09-05,False,GRP-Policy;GRP-AllStaff
+agarcia,Aisha Garcia,HR,True,2021-04-01,2026-04-02,2026-08-01,False,GRP-HR;GRP-AllStaff
+rking,Ryan King,Legal,True,2021-02-19,2026-11-09,2026-05-29,True,GRP-Legal;GRP-AllStaff
+jmartinez,Jordan Martinez,Policy,True,2020-05-17,2026-11-17,2026-07-08,False,GRP-Policy;GRP-AllStaff
+slewis,Sam Lewis,HR,True,2023-12-15,2026-11-08,2026-05-27,False,GRP-HR;GRP-AllStaff
+mdavis,Michael Davis,Events,True,2024-09-03,2026-11-16,2026-08-11,False,GRP-Events;GRP-AllStaff
+ohall,Omar Hall,Legal,True,2019-03-19,2026-11-25,2026-08-16,False,GRP-Legal;GRP-AllStaff
+rpatel,Rachel Patel,Finance,True,2022-04-03,2026-11-12,2026-11-06,False,GRP-Finance;GRP-AllStaff
+sdavis,Sam Davis,HR,False,2020-11-23,2023-09-09,2026-08-28,False,
+rwalker,Ryan Walker,Communications,True,2024-10-12,2026-11-07,2026-08-21,False,GRP-Communications;GRP-AllStaff
+djohnson,Daniel Johnson,IT,True,2019-12-03,2026-11-26,2026-11-26,False,GRP-IT;GRP-AllStaff;Domain Admins
+mhall,Maria Hall,Finance,True,2019-01-06,2026-11-23,2026-06-08,False,GRP-Finance;GRP-AllStaff
+jclark,Julia Clark,HR,True,2024-04-20,2026-11-24,2026-10-17,False,GRP-HR;GRP-AllStaff
+bwilson,Brandon Wilson,Events,True,2023-09-19,2026-11-16,2026-09-05,False,GRP-Events;GRP-AllStaff
+ssmith,Sam Smith,IT,True,2021-08-02,2026-11-21,2026-10-30,False,GRP-IT;GRP-AllStaff;Domain Admins
+nlee,Nina Lee,Communications,True,2021-05-31,2026-11-15,2026-08-11,False,GRP-Communications;GRP-AllStaff
+snguyen,Sofia Nguyen,Communications,False,2020-04-02,2024-04-18,2026-07-26,False,
+mking,Marcus King,Communications,True,2022-05-26,2026-11-07,2026-08-04,False,GRP-Communications;GRP-AllStaff
+bwright,Brandon Wright,Communications,False,2022-12-14,2026-07-24,2026-09-12,False,
+oyoung,Omar Young,Membership,True,2024-03-18,2026-11-17,2026-11-12,False,GRP-Membership;GRP-AllStaff
+adavis,Andre Davis,Membership,True,2026-02-22,2026-11-19,2026-08-26,False,GRP-Membership;GRP-AllStaff
+eclark,Ethan Clark,Legal,True,2026-08-06,2026-11-12,2026-09-17,True,GRP-Legal;GRP-AllStaff
+hclark,Hannah Clark,Legal,True,2023-08-13,2026-07-14,2026-05-19,False,GRP-Legal;GRP-AllStaff
+ahill,Andre Hill,Legal,True,2022-03-27,2026-11-14,2026-10-21,False,GRP-Legal;GRP-AllStaff
+rgreen,Rachel Green,Membership,True,2026-08-21,2026-11-17,2026-10-25,False,GRP-Membership;GRP-AllStaff
+lbrown,Leah Brown,Policy,True,2026-02-24,2026-11-22,2026-05-22,False,GRP-Policy;GRP-AllStaff
+hgarcia,Hannah Garcia,IT,True,2026-05-17,2026-06-28,2026-09-21,False,GRP-IT;GRP-AllStaff;Domain Admins
+owalker,Omar Walker,Communications,True,2021-05-14,2026-11-13,2026-06-01,False,GRP-Communications;GRP-AllStaff
+odavis,Olivia Davis,Policy,False,2024-07-12,2024-09-13,2026-05-19,False,GRP-Policy;GRP-AllStaff
+sgarcia,Sofia Garcia,Membership,True,2023-01-11,2026-11-12,2026-10-02,False,GRP-Membership;GRP-AllStaff
+epatel,Emily Patel,Policy,True,2025-08-13,2026-11-09,2026-10-04,False,GRP-Policy;GRP-AllStaff
+bnguyen,Brandon Nguyen,Communications,True,2019-08-25,2026-11-12,2026-09-06,False,GRP-Communications;GRP-AllStaff
+rhill,Rachel Hill,Communications,False,2025-08-28,2026-06-12,2026-10-22,False,GRP-Communications;GRP-AllStaff
+ahall,Aisha Hall,Events,True,2022-01-30,2026-11-24,2026-08-24,False,GRP-Events;GRP-AllStaff
+jlopez,Julia Lopez,HR,True,2025-08-03,2026-11-24,2026-08-15,False,GRP-HR;GRP-AllStaff
+dmartinez,David Martinez,Legal,True,2026-07-02,2026-11-20,2026-10-06,False,GRP-Legal;GRP-AllStaff
+pking,Priya King,HR,True,2020-10-21,2026-11-13,2026-07-25,False,GRP-HR;GRP-AllStaff
+lhall,Leah Hall,Membership,True,2023-02-26,2026-11-18,2026-05-18,False,GRP-Membership;GRP-AllStaff
+swalker,Sofia Walker,Membership,True,2024-11-19,2026-11-15,2026-09-22,False,GRP-Membership;GRP-AllStaff
+elewis,Ethan Lewis,Communications,True,2024-12-23,2026-11-12,2026-09-11,False,GRP-Communications;GRP-AllStaff
+fbrown,Fatima Brown,HR,True,2020-08-18,2026-11-24,2026-07-26,False,GRP-HR;GRP-AllStaff
+obrown,Olivia Brown,Policy,False,2021-07-28,2023-11-27,2026-06-30,False,
+aking,Andre King,Membership,True,2019-11-15,2026-11-18,2026-07-22,False,GRP-Membership;GRP-AllStaff
+alee,Aisha Lee,Policy,True,2022-05-29,2026-11-23,2026-09-06,False,GRP-Policy;GRP-AllStaff
+spatel,Sofia Patel,Finance,True,2023-09-30,2026-11-26,2026-10-06,False,GRP-Finance;GRP-AllStaff
+lwilson,Luis Wilson,Policy,True,2026-04-26,2026-11-20,2026-06-19,False,GRP-Policy;GRP-AllStaff
+mnguyen,Michael Nguyen,Communications,True,2021-04-02,2026-11-11,2026-10-17,False,GRP-Communications;GRP-AllStaff
+eking,Emily King,Membership,False,2021-06-23,2023-11-19,2026-08-22,False,GRP-Membership;GRP-AllStaff
+jhill,Jordan Hill,Finance,True,2024-08-16,2026-11-09,2026-08-23,False,GRP-Finance;GRP-AllStaff
+pwilson,Priya Wilson,Membership,True,2024-01-23,2026-11-14,2026-09-07,False,GRP-Membership;GRP-AllStaff
+dwright,Daniel Wright,Legal,True,2023-08-05,2026-02-16,2026-08-17,True,GRP-Legal;GRP-AllStaff
+shill,Sofia Hill,HR,True,2023-12-30,2026-11-23,2026-07-19,False,GRP-HR;GRP-AllStaff
+phill,Priya Hill,Membership,True,2022-09-16,2026-11-09,2026-09-18,False,GRP-Membership;GRP-AllStaff
+abrown,Aisha Brown,Legal,True,2021-10-21,2026-11-23,2026-05-26,False,GRP-Legal;GRP-AllStaff
+emartinez,Ethan Martinez,Policy,True,2021-10-01,2026-11-27,2026-11-07,False,GRP-Policy;GRP-AllStaff
+mwright,Michael Wright,Policy,True,2022-01-29,2026-11-17,2026-07-01,False,GRP-Policy;GRP-AllStaff
+lking,Luis King,Events,False,2020-01-13,2022-01-25,2026-10-17,False,GRP-Events;GRP-AllStaff
+lpatel,Luis Patel,HR,True,2024-07-05,2026-11-24,2026-08-26,False,GRP-HR;GRP-AllStaff
+cking,Chloe King,Events,True,2021-01-27,2026-11-11,2026-08-27,False,GRP-Events;GRP-AllStaff
+ewright,Ethan Wright,Membership,True,2021-04-10,2026-11-14,2026-11-01,False,GRP-Membership;GRP-AllStaff
+oclark,Olivia Clark,Finance,True,2023-09-11,2026-11-14,2026-08-12,False,GRP-Finance;GRP-AllStaff
+shall,Sofia Hall,Legal,True,2019-05-16,2026-11-26,2026-07-10,False,GRP-Legal;GRP-AllStaff
+mgarcia,Maria Garcia,Membership,True,2023-04-10,2026-11-09,2026-11-05,True,GRP-Membership;GRP-AllStaff
+khall,Kevin Hall,HR,True,2026-05-29,2026-11-18,2026-10-11,False,GRP-HR;GRP-AllStaff
+dclark,David Clark,Membership,True,2026-04-02,2026-11-14,2026-05-25,False,GRP-Membership;GRP-AllStaff
+slee,Sofia Lee,Communications,True,2022-09-10,2026-11-24,2026-09-05,False,GRP-Communications;GRP-AllStaff
+rjohnson,Rachel Johnson,Legal,True,2021-06-30,2026-11-12,2026-07-20,False,GRP-Legal;GRP-AllStaff
+dgreen,David Green,Events,True,2026-05-29,2026-11-19,2026-09-30,False,GRP-Events;GRP-AllStaff
+dsmith,Daniel Smith,Events,True,2026-08-24,2026-11-23,2026-11-24,False,GRP-Events;GRP-AllStaff
+twilson,Tyler Wilson,HR,True,2024-06-08,2026-11-18,2026-10-08,False,GRP-HR;GRP-AllStaff
+gwilson,Grace Wilson,Policy,True,2019-03-10,2026-11-13,2026-05-31,False,GRP-Policy;GRP-AllStaff
+ngarcia,Nina Garcia,HR,True,2024-05-05,2026-11-07,2026-05-24,False,GRP-HR;GRP-AllStaff
+lgarcia,Leah Garcia,Events,True,2019-10-08,2026-11-17,2026-10-01,False,GRP-Events;GRP-AllStaff
+rwilson,Rachel Wilson,Communications,True,2025-05-08,2026-11-18,2026-08-07,False,GRP-Communications;GRP-AllStaff
+lwalker,Leah Walker,Legal,True,2026-03-12,2026-11-26,2026-06-28,False,GRP-Legal;GRP-AllStaff;Domain Admins
+nmartinez,Nina Martinez,Communications,True,2023-12-22,2026-11-16,2026-11-11,True,GRP-Communications;GRP-AllStaff
+olopez,Omar Lopez,Membership,True,2021-10-16,2026-11-08,2026-09-06,False,GRP-Membership;GRP-AllStaff
+mjohnson,Maria Johnson,Events,True,2021-08-03,2026-05-03,2026-10-03,False,GRP-Events;GRP-AllStaff
+hhill,Hannah Hill,Communications,True,2025-04-25,2026-11-22,2026-10-17,False,GRP-Communications;GRP-AllStaff
+blewis,Brandon Lewis,IT,True,2020-11-06,2026-11-27,2026-10-01,False,GRP-IT;GRP-AllStaff;Domain Admins
+dnguyen,Daniel Nguyen,Finance,True,2020-01-15,2026-11-09,2026-05-20,True,GRP-Finance;GRP-AllStaff
+edavis,Ethan Davis,Finance,True,2020-01-27,2026-11-27,2026-08-10,False,GRP-Finance;GRP-AllStaff
+kgreen,Kevin Green,HR,True,2019-01-09,2026-11-10,2026-06-23,False,GRP-HR;GRP-AllStaff
+jgarcia,James Garcia,IT,True,2019-02-16,2026-11-21,2026-08-23,True,GRP-IT;GRP-AllStaff;Domain Admins
+llee,Leah Lee,Communications,True,2023-01-19,2026-11-21,2026-08-06,False,GRP-Communications;GRP-AllStaff
+gyoung,Grace Young,Legal,True,2024-06-21,2026-08-06,2026-06-22,False,GRP-Legal;GRP-AllStaff
+dlee,David Lee,IT,True,2021-09-27,2026-05-18,2026-09-03,False,GRP-IT;GRP-AllStaff;Domain Admins
+ehall,Emily Hall,Legal,True,2019-11-05,2026-04-25,2026-08-08,False,GRP-Legal;GRP-AllStaff
+syoung,Sam Young,IT,True,2022-05-23,2026-07-16,2026-07-10,False,GRP-IT;GRP-AllStaff
