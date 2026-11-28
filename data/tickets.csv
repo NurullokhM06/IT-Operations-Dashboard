@@ -1,0 +1,641 @@
+TicketID,Opened,Closed,Status,Category,Priority,Department,AssignedTech,SLA_Hours
+T-20639,2026-06-01 14:34,2026-06-01 17:58,Closed,Email / Microsoft 365,Critical,Policy,M. Okafor,4
+T-20448,2026-06-02 03:14,2026-06-02 03:56,Closed,Network / VPN,Medium,Membership,IT Intern,24
+T-20051,2026-06-02 06:44,2026-06-02 10:56,Closed,Offboarding,Medium,Communications,M. Okafor,24
+T-20476,2026-06-02 12:49,2026-06-03 01:49,Closed,Offboarding,High,Events,IT Intern,8
+T-20126,2026-06-02 17:36,2026-06-03 08:48,Closed,Hardware Failure,Critical,Events,M. Okafor,4
+T-20518,2026-06-02 20:38,2026-06-02 21:32,Closed,Password / Account Lockout,Medium,Membership,IT Intern,24
+T-20572,2026-06-02 21:07,2026-06-03 01:13,Closed,Teams / Video Conferencing,Medium,Finance,IT Intern,24
+T-20044,2026-06-03 01:21,2026-06-03 08:15,Closed,Printer / Peripheral,Medium,Events,J. Chen,24
+T-20059,2026-06-04 05:11,2026-06-04 07:35,Closed,Password / Account Lockout,Low,Legal,J. Chen,72
+T-20500,2026-06-04 14:58,2026-06-05 06:46,Closed,Network / VPN,Low,Policy,M. Okafor,72
+T-20180,2026-06-05 01:33,2026-06-05 13:33,Closed,Software Install / Licensing,Medium,Membership,M. Okafor,24
+T-20374,2026-06-05 09:08,2026-06-05 13:26,Closed,Printer / Peripheral,High,Legal,J. Chen,8
+T-20353,2026-06-05 14:01,2026-06-05 16:25,Closed,Email / Microsoft 365,Low,Finance,M. Okafor,72
+T-20393,2026-06-05 15:48,2026-06-06 01:30,Closed,Software Install / Licensing,High,Policy,IT Intern,8
+T-20030,2026-06-05 23:37,2026-06-06 07:55,Closed,New Hire Setup,Medium,HR,J. Chen,24
+T-20490,2026-06-06 07:57,2026-06-06 15:33,Closed,Printer / Peripheral,Medium,Legal,A. Rivera,24
+T-20373,2026-06-07 03:15,2026-06-07 03:51,Closed,Teams / Video Conferencing,High,Legal,IT Intern,8
+T-20582,2026-06-08 14:08,2026-06-08 16:50,Closed,Printer / Peripheral,Medium,Membership,M. Okafor,24
+T-20130,2026-06-08 16:01,2026-06-09 03:07,Closed,Software Install / Licensing,Medium,Membership,J. Chen,24
+T-20467,2026-06-09 03:35,2026-06-09 13:17,Closed,New Hire Setup,Medium,Finance,M. Okafor,24
+T-20340,2026-06-09 04:49,2026-06-09 07:13,Closed,Network / VPN,High,Membership,IT Intern,8
+T-20585,2026-06-09 11:29,2026-06-09 21:17,Closed,Printer / Peripheral,Low,HR,A. Rivera,72
+T-20433,2026-06-09 12:20,2026-06-10 11:14,Closed,Software Install / Licensing,Medium,Events,J. Chen,24
+T-20306,2026-06-09 14:05,2026-06-09 19:41,Closed,Printer / Peripheral,Low,Policy,IT Intern,72
+T-20221,2026-06-09 23:01,2026-06-10 07:43,Closed,Printer / Peripheral,Low,Policy,M. Okafor,72
+T-20194,2026-06-10 23:07,2026-06-12 00:07,Closed,Hardware Failure,Medium,Membership,M. Okafor,24
+T-20008,2026-06-11 07:18,2026-06-11 09:18,Closed,Printer / Peripheral,Medium,Events,M. Okafor,24
+T-20394,2026-06-11 17:50,2026-06-11 23:38,Closed,Hardware Failure,High,Communications,IT Intern,8
+T-20540,2026-06-12 02:46,2026-06-12 03:46,Closed,Email / Microsoft 365,High,IT,IT Intern,8
+T-20596,2026-06-12 06:24,2026-06-12 11:12,Closed,Email / Microsoft 365,High,Events,J. Chen,8
+T-20632,2026-06-12 11:29,2026-06-12 12:35,Closed,Password / Account Lockout,Medium,Communications,A. Rivera,24
+T-20302,2026-06-12 13:59,2026-06-12 16:11,Closed,Email / Microsoft 365,Low,Legal,J. Chen,72
+T-20554,2026-06-12 16:40,2026-06-12 21:28,Closed,New Hire Setup,High,Legal,M. Okafor,8
+T-20311,2026-06-12 17:28,2026-06-13 09:04,Closed,New Hire Setup,Medium,Finance,A. Rivera,24
+T-20343,2026-06-12 22:57,2026-06-13 01:57,Closed,Teams / Video Conferencing,Medium,HR,IT Intern,24
+T-20379,2026-06-13 17:15,2026-06-14 00:09,Closed,Offboarding,Low,Policy,IT Intern,72
+T-20035,2026-06-15 04:52,2026-06-15 06:28,Closed,Email / Microsoft 365,Low,Membership,M. Okafor,72
+T-20269,2026-06-15 16:51,2026-06-16 02:09,Closed,Email / Microsoft 365,Medium,Legal,M. Okafor,24
+T-20351,2026-06-15 20:03,,In Progress,Printer / Peripheral,Low,HR,M. Okafor,72
+T-20447,2026-06-16 04:32,2026-06-16 19:26,Closed,Software Install / Licensing,Medium,Communications,IT Intern,24
+T-20197,2026-06-16 10:03,2026-06-16 10:33,Closed,Printer / Peripheral,Medium,HR,J. Chen,24
+T-20405,2026-06-16 13:16,2026-06-17 02:52,Closed,Software Install / Licensing,High,Legal,M. Okafor,8
+T-20432,2026-06-16 17:46,2026-06-16 19:16,Closed,Password / Account Lockout,Medium,HR,A. Rivera,24
+T-20557,2026-06-16 19:23,2026-06-17 06:53,Closed,Software Install / Licensing,High,Events,IT Intern,8
+T-20255,2026-06-17 00:31,2026-06-17 04:25,Closed,Software Install / Licensing,Low,HR,J. Chen,72
+T-20333,2026-06-17 23:12,2026-06-18 00:42,Closed,Email / Microsoft 365,Critical,Policy,M. Okafor,4
+T-20450,2026-06-18 00:24,2026-06-18 07:18,Closed,Hardware Failure,Low,Policy,J. Chen,72
+T-20199,2026-06-18 00:43,2026-06-18 15:31,Closed,Software Install / Licensing,Low,HR,J. Chen,72
+T-20228,2026-06-19 01:01,2026-06-19 07:37,Closed,Network / VPN,High,Membership,M. Okafor,8
+T-20440,2026-06-19 01:09,2026-06-19 06:21,Closed,Email / Microsoft 365,Low,Finance,J. Chen,72
+T-20273,2026-06-19 01:21,,In Progress,Email / Microsoft 365,Medium,Events,A. Rivera,24
+T-20219,2026-06-19 01:53,2026-06-20 07:53,Closed,Hardware Failure,High,Policy,IT Intern,8
+T-20565,2026-06-19 02:37,2026-06-19 16:13,Closed,Offboarding,Medium,IT,M. Okafor,24
+T-20576,2026-06-19 06:08,,Open,Password / Account Lockout,High,Communications,IT Intern,8
+T-20601,2026-06-19 09:32,2026-06-20 09:08,Closed,Software Install / Licensing,Medium,Events,M. Okafor,24
+T-20587,2026-06-19 10:22,2026-06-19 10:52,Closed,Password / Account Lockout,Medium,Policy,IT Intern,24
+T-20023,2026-06-19 15:11,2026-06-20 07:17,Closed,Network / VPN,Low,Policy,A. Rivera,72
+T-20097,2026-06-19 16:47,2026-06-20 10:11,Closed,New Hire Setup,Medium,HR,M. Okafor,24
+T-20179,2026-06-19 17:35,2026-06-20 09:41,Closed,Hardware Failure,Critical,Finance,J. Chen,4
+T-20010,2026-06-19 21:35,2026-06-21 01:23,Closed,New Hire Setup,Medium,Legal,J. Chen,24
+T-20000,2026-06-19 22:13,2026-06-20 05:07,Closed,Email / Microsoft 365,Medium,Membership,IT Intern,24
+T-20454,2026-06-19 22:26,2026-06-20 21:56,Closed,Software Install / Licensing,Medium,HR,A. Rivera,24
+T-20370,2026-06-19 23:29,,Open,Hardware Failure,Low,Communications,IT Intern,72
+T-20104,2026-06-20 00:03,2026-06-20 00:21,Closed,Password / Account Lockout,Medium,Communications,A. Rivera,24
+T-20164,2026-06-22 14:35,2026-06-22 21:35,Closed,Email / Microsoft 365,Low,Finance,J. Chen,72
+T-20318,2026-06-22 18:04,2026-06-22 19:10,Closed,Password / Account Lockout,Medium,Policy,M. Okafor,24
+T-20231,2026-06-22 22:05,2026-06-22 23:05,Closed,Password / Account Lockout,Medium,IT,J. Chen,24
+T-20464,2026-06-23 03:08,2026-06-23 06:56,Closed,Software Install / Licensing,Medium,HR,M. Okafor,24
+T-20363,2026-06-23 11:18,2026-06-23 22:48,Closed,Software Install / Licensing,Medium,Membership,J. Chen,24
+T-20457,2026-06-23 16:59,2026-06-24 15:35,Closed,Offboarding,Medium,Legal,A. Rivera,24
+T-20195,2026-06-23 19:50,,In Progress,Email / Microsoft 365,High,Policy,IT Intern,8
+T-20086,2026-06-24 06:40,2026-06-25 12:40,Closed,Hardware Failure,High,Policy,A. Rivera,8
+T-20153,2026-06-24 09:45,2026-06-24 10:45,Closed,Teams / Video Conferencing,High,Policy,IT Intern,8
+T-20098,2026-06-24 13:00,2026-06-24 14:24,Closed,Password / Account Lockout,Medium,Events,M. Okafor,24
+T-20191,2026-06-24 23:45,2026-06-25 09:51,Closed,Email / Microsoft 365,Low,Communications,IT Intern,72
+T-20489,2026-06-25 16:26,2026-06-25 17:26,Closed,Password / Account Lockout,Medium,Communications,J. Chen,24
+T-20054,2026-06-25 19:59,2026-06-26 00:41,Closed,Software Install / Licensing,Medium,Policy,J. Chen,24
+T-20039,2026-06-26 01:54,2026-06-27 11:36,Closed,New Hire Setup,Low,HR,IT Intern,72
+T-20354,2026-06-26 06:51,2026-06-26 07:09,Closed,Password / Account Lockout,Critical,Communications,A. Rivera,4
+T-20061,2026-06-26 07:22,,In Progress,Network / VPN,High,Legal,M. Okafor,8
+T-20093,2026-06-26 11:09,2026-06-26 11:39,Closed,Password / Account Lockout,Critical,HR,J. Chen,4
+T-20322,2026-06-26 14:57,2026-06-26 19:45,Closed,Software Install / Licensing,High,Finance,IT Intern,8
+T-20581,2026-06-26 16:59,2026-06-26 17:35,Closed,Password / Account Lockout,Medium,Membership,IT Intern,24
+T-20492,2026-06-26 17:49,2026-06-26 20:19,Closed,Password / Account Lockout,Low,Finance,J. Chen,72
+T-20004,2026-06-26 19:57,2026-06-29 02:51,Closed,Hardware Failure,Medium,IT,J. Chen,24
+T-20175,2026-06-26 21:48,2026-06-27 03:30,Closed,Software Install / Licensing,Medium,Events,IT Intern,24
+T-20095,2026-06-27 02:41,2026-06-27 05:17,Closed,Printer / Peripheral,High,Membership,M. Okafor,8
+T-20310,2026-06-27 22:02,2026-06-28 04:26,Closed,Printer / Peripheral,Medium,Membership,A. Rivera,24
+T-20300,2026-06-29 03:28,2026-06-30 00:28,Closed,Offboarding,Low,IT,J. Chen,72
+T-20345,2026-06-29 09:02,2026-06-29 23:50,Closed,Network / VPN,Low,Events,A. Rivera,72
+T-20009,2026-06-29 10:24,2026-06-29 14:36,Closed,Email / Microsoft 365,High,Policy,M. Okafor,8
+T-20326,2026-06-29 17:28,2026-06-29 20:52,Closed,Teams / Video Conferencing,Medium,HR,A. Rivera,24
+T-20198,2026-06-29 18:55,2026-06-29 20:07,Closed,Password / Account Lockout,Low,Policy,M. Okafor,72
+T-20426,2026-06-29 20:37,2026-06-29 21:19,Closed,Password / Account Lockout,Low,Events,IT Intern,72
+T-20118,2026-06-30 06:14,2026-06-30 14:38,Closed,Software Install / Licensing,Low,Membership,M. Okafor,72
+T-20174,2026-06-30 15:51,2026-07-01 00:03,Closed,Software Install / Licensing,Medium,Membership,J. Chen,24
+T-20592,2026-06-30 19:20,2026-06-30 21:32,Closed,Email / Microsoft 365,Medium,Finance,IT Intern,24
+T-20128,2026-06-30 21:18,2026-07-01 03:42,Closed,Printer / Peripheral,Medium,Finance,M. Okafor,24
+T-20016,2026-07-01 01:26,2026-07-01 14:32,Closed,Email / Microsoft 365,Low,HR,IT Intern,72
+T-20105,2026-07-01 03:37,2026-07-02 11:01,Closed,Software Install / Licensing,Low,Finance,J. Chen,72
+T-20376,2026-07-01 08:27,2026-07-01 13:27,Closed,Network / VPN,Medium,Legal,M. Okafor,24
+T-20223,2026-07-01 13:59,2026-07-01 15:53,Closed,Software Install / Licensing,Low,Communications,J. Chen,72
+T-20123,2026-07-01 19:10,2026-07-01 19:40,Closed,Teams / Video Conferencing,Medium,Communications,M. Okafor,24
+T-20436,2026-07-02 15:21,2026-07-03 11:51,Closed,New Hire Setup,Medium,Events,A. Rivera,24
+T-20113,2026-07-02 16:53,2026-07-02 22:11,Closed,Printer / Peripheral,Medium,Finance,M. Okafor,24
+T-20324,2026-07-03 01:14,2026-07-03 01:44,Closed,Password / Account Lockout,Medium,Policy,M. Okafor,24
+T-20616,2026-07-03 02:49,2026-07-03 07:37,Closed,Network / VPN,Medium,Communications,M. Okafor,24
+T-20040,2026-07-03 03:08,2026-07-03 17:08,Closed,Network / VPN,Low,Finance,M. Okafor,72
+T-20297,2026-07-03 03:41,2026-07-03 06:17,Closed,Offboarding,Medium,Membership,M. Okafor,24
+T-20625,2026-07-03 04:47,2026-07-03 12:59,Closed,New Hire Setup,High,Legal,M. Okafor,8
+T-20060,2026-07-03 10:50,2026-07-03 21:56,Closed,Email / Microsoft 365,Low,Communications,A. Rivera,72
+T-20511,2026-07-03 15:48,2026-07-03 19:48,Closed,Network / VPN,High,Membership,A. Rivera,8
+T-20429,2026-07-03 16:18,2026-07-03 18:00,Closed,Password / Account Lockout,Medium,Finance,A. Rivera,24
+T-20002,2026-07-03 17:16,2026-07-03 23:10,Closed,Email / Microsoft 365,Low,IT,IT Intern,72
+T-20038,2026-07-03 17:55,2026-07-03 20:19,Closed,Teams / Video Conferencing,Low,Legal,M. Okafor,72
+T-20371,2026-07-03 18:38,2026-07-04 03:38,Closed,Email / Microsoft 365,Low,Communications,IT Intern,72
+T-20045,2026-07-03 18:52,2026-07-03 19:52,Closed,Printer / Peripheral,High,IT,A. Rivera,8
+T-20551,2026-07-03 19:34,2026-07-03 20:16,Closed,Password / Account Lockout,Low,Finance,J. Chen,72
+T-20552,2026-07-04 04:34,2026-07-04 06:34,Closed,Password / Account Lockout,Low,Communications,M. Okafor,72
+T-20190,2026-07-04 17:38,2026-07-04 21:56,Closed,Printer / Peripheral,High,IT,J. Chen,8
+T-20014,2026-07-05 10:51,2026-07-06 19:15,Closed,Software Install / Licensing,Low,Communications,IT Intern,72
+T-20205,2026-07-05 22:25,2026-07-06 03:49,Closed,Network / VPN,Low,Communications,A. Rivera,72
+T-20143,2026-07-06 00:42,2026-07-06 01:48,Closed,Password / Account Lockout,Medium,Membership,M. Okafor,24
+T-20120,2026-07-06 06:20,2026-07-06 20:32,Closed,Network / VPN,Low,Policy,A. Rivera,72
+T-20408,2026-07-06 16:17,2026-07-07 00:17,Closed,Email / Microsoft 365,Medium,Legal,J. Chen,24
+T-20629,2026-07-07 04:41,2026-07-07 05:17,Closed,Password / Account Lockout,Medium,Communications,IT Intern,24
+T-20052,2026-07-07 07:02,2026-07-08 03:50,Closed,Software Install / Licensing,Low,Finance,IT Intern,72
+T-20610,2026-07-08 08:57,2026-07-08 11:45,Closed,Password / Account Lockout,Low,Events,A. Rivera,72
+T-20521,2026-07-08 11:24,,In Progress,Printer / Peripheral,Medium,IT,J. Chen,24
+T-20280,2026-07-08 11:52,2026-07-08 14:40,Closed,Password / Account Lockout,Low,Legal,A. Rivera,72
+T-20301,2026-07-08 16:49,2026-07-09 00:37,Closed,Printer / Peripheral,Medium,Events,A. Rivera,24
+T-20550,2026-07-08 17:59,2026-07-09 15:59,Closed,Software Install / Licensing,Medium,Policy,J. Chen,24
+T-20078,2026-07-08 18:33,,Open,Email / Microsoft 365,Medium,Legal,A. Rivera,24
+T-20531,2026-07-09 05:30,2026-07-09 16:54,Closed,Offboarding,Low,Communications,A. Rivera,72
+T-20367,2026-07-09 15:48,2026-07-09 22:42,Closed,Printer / Peripheral,Low,Communications,J. Chen,72
+T-20357,2026-07-09 20:10,2026-07-10 02:34,Closed,Network / VPN,Low,HR,M. Okafor,72
+T-20244,2026-07-10 00:20,2026-07-10 05:02,Closed,Printer / Peripheral,Low,Legal,J. Chen,72
+T-20372,2026-07-10 05:04,2026-07-12 10:04,Closed,Hardware Failure,Low,IT,A. Rivera,72
+T-20136,2026-07-10 05:45,2026-07-10 20:51,Closed,New Hire Setup,Low,Legal,IT Intern,72
+T-20630,2026-07-10 06:39,2026-07-10 19:33,Closed,Network / VPN,Low,Legal,IT Intern,72
+T-20560,2026-07-10 10:03,2026-07-10 16:27,Closed,Software Install / Licensing,Medium,Legal,IT Intern,24
+T-20138,2026-07-10 12:47,2026-07-10 15:47,Closed,Teams / Video Conferencing,High,Policy,M. Okafor,8
+T-20451,2026-07-10 15:04,2026-07-11 09:28,Closed,New Hire Setup,Low,Finance,A. Rivera,72
+T-20222,2026-07-10 17:57,2026-07-10 22:21,Closed,Email / Microsoft 365,Low,Membership,A. Rivera,72
+T-20569,2026-07-10 18:05,2026-07-11 02:05,Closed,Email / Microsoft 365,Medium,Membership,M. Okafor,24
+T-20477,2026-07-10 19:59,2026-07-10 23:05,Closed,Printer / Peripheral,High,Membership,M. Okafor,8
+T-20515,2026-07-10 22:37,2026-07-11 04:25,Closed,New Hire Setup,Critical,IT,M. Okafor,4
+T-20627,2026-07-11 16:27,2026-07-12 00:33,Closed,Software Install / Licensing,Medium,Membership,A. Rivera,24
+T-20056,2026-07-13 01:23,2026-07-13 07:23,Closed,Teams / Video Conferencing,Medium,Events,J. Chen,24
+T-20398,2026-07-13 07:59,2026-07-13 09:47,Closed,Teams / Video Conferencing,Low,Membership,IT Intern,72
+T-20303,2026-07-13 16:35,2026-07-14 19:35,Closed,Hardware Failure,High,Events,J. Chen,8
+T-20072,2026-07-14 01:31,2026-07-14 02:49,Closed,Password / Account Lockout,Medium,Legal,M. Okafor,24
+T-20332,2026-07-14 03:15,2026-07-14 08:51,Closed,Network / VPN,High,Communications,IT Intern,8
+T-20182,2026-07-14 05:10,2026-07-14 11:04,Closed,Teams / Video Conferencing,Medium,Communications,J. Chen,24
+T-20050,2026-07-14 06:47,2026-07-14 09:05,Closed,Teams / Video Conferencing,Medium,Membership,IT Intern,24
+T-20248,2026-07-14 20:01,2026-07-15 03:01,Closed,Printer / Peripheral,Low,Finance,M. Okafor,72
+T-20283,2026-07-16 05:47,2026-07-16 09:41,Closed,Hardware Failure,High,Policy,IT Intern,8
+T-20577,2026-07-16 06:02,2026-07-17 00:20,Closed,Software Install / Licensing,Low,IT,A. Rivera,72
+T-20162,2026-07-16 08:08,2026-07-16 21:32,Closed,Offboarding,Low,Communications,A. Rivera,72
+T-20391,2026-07-16 20:26,2026-07-16 22:02,Closed,Email / Microsoft 365,Medium,Finance,M. Okafor,24
+T-20235,2026-07-16 20:33,2026-07-17 08:03,Closed,Network / VPN,Low,Membership,A. Rivera,72
+T-20590,2026-07-17 01:10,2026-07-17 07:04,Closed,Network / VPN,Medium,Events,J. Chen,24
+T-20259,2026-07-17 04:54,2026-07-19 10:18,Closed,Hardware Failure,Medium,IT,A. Rivera,24
+T-20397,2026-07-17 05:31,2026-07-18 00:19,Closed,Offboarding,Medium,Legal,J. Chen,24
+T-20533,2026-07-17 06:50,2026-07-17 07:26,Closed,Password / Account Lockout,Critical,Finance,A. Rivera,4
+T-20127,2026-07-17 07:07,2026-07-20 02:25,Closed,Hardware Failure,Medium,Policy,A. Rivera,24
+T-20595,2026-07-17 07:40,,Open,Printer / Peripheral,Low,IT,J. Chen,72
+T-20548,2026-07-17 09:54,2026-07-17 17:42,Closed,Email / Microsoft 365,Medium,Legal,J. Chen,24
+T-20501,2026-07-17 15:07,2026-07-18 17:07,Closed,Hardware Failure,High,IT,IT Intern,8
+T-20513,2026-07-17 17:13,2026-07-18 08:43,Closed,Software Install / Licensing,Medium,HR,A. Rivera,24
+T-20387,2026-07-17 18:58,,Open,Printer / Peripheral,Medium,Membership,J. Chen,24
+T-20163,2026-07-18 04:41,2026-07-19 18:29,Closed,Hardware Failure,High,Policy,M. Okafor,8
+T-20589,2026-07-18 15:54,2026-07-18 18:06,Closed,Password / Account Lockout,Low,Communications,A. Rivera,72
+T-20356,2026-07-20 03:07,,Open,Password / Account Lockout,Low,Communications,J. Chen,72
+T-20435,2026-07-20 13:08,2026-07-20 15:50,Closed,Password / Account Lockout,Low,Communications,A. Rivera,72
+T-20055,2026-07-21 03:34,2026-07-21 04:16,Closed,Password / Account Lockout,High,Policy,M. Okafor,8
+T-20482,2026-07-21 10:33,2026-07-22 04:51,Closed,New Hire Setup,Medium,Communications,IT Intern,24
+T-20422,2026-07-21 13:02,2026-07-21 21:38,Closed,Network / VPN,Low,Membership,J. Chen,72
+T-20463,2026-07-21 15:27,2026-07-21 17:09,Closed,Printer / Peripheral,Medium,Policy,A. Rivera,24
+T-20263,2026-07-22 20:43,2026-07-23 00:49,Closed,Software Install / Licensing,High,Membership,J. Chen,8
+T-20385,2026-07-24 01:58,2026-07-24 13:22,Closed,Email / Microsoft 365,Low,Finance,M. Okafor,72
+T-20288,2026-07-24 04:26,2026-07-24 05:44,Closed,Password / Account Lockout,Low,Events,IT Intern,72
+T-20015,2026-07-24 04:45,2026-07-24 06:33,Closed,Password / Account Lockout,Low,IT,IT Intern,72
+T-20377,2026-07-24 05:34,2026-07-27 18:52,Closed,Hardware Failure,Low,Policy,M. Okafor,72
+T-20202,2026-07-24 06:52,2026-07-24 13:04,Closed,Email / Microsoft 365,Low,Finance,A. Rivera,72
+T-20296,2026-07-24 08:29,2026-07-24 17:29,Closed,Email / Microsoft 365,Medium,Communications,A. Rivera,24
+T-20256,2026-07-24 10:36,2026-07-24 11:00,Closed,Email / Microsoft 365,High,Events,J. Chen,8
+T-20461,2026-07-24 20:20,2026-07-25 03:26,Closed,Email / Microsoft 365,Low,Events,IT Intern,72
+T-20524,2026-07-24 20:31,2026-07-24 21:37,Closed,Password / Account Lockout,Medium,Events,A. Rivera,24
+T-20323,2026-07-24 22:51,2026-07-25 02:45,Closed,Printer / Peripheral,Medium,Events,M. Okafor,24
+T-20638,2026-07-25 06:24,2026-07-25 19:48,Closed,New Hire Setup,Medium,Membership,IT Intern,24
+T-20364,2026-07-27 10:14,2026-07-27 12:08,Closed,Network / VPN,Critical,Membership,M. Okafor,4
+T-20468,2026-07-27 17:23,2026-07-27 18:59,Closed,Password / Account Lockout,Medium,Communications,J. Chen,24
+T-20443,2026-07-28 09:02,2026-07-28 15:50,Closed,Network / VPN,Medium,Communications,IT Intern,24
+T-20384,2026-07-28 17:36,2026-07-28 21:12,Closed,Software Install / Licensing,Critical,Communications,A. Rivera,4
+T-20124,2026-07-29 00:34,2026-07-29 15:34,Closed,Network / VPN,Low,Finance,A. Rivera,72
+T-20212,2026-07-29 03:02,2026-07-30 12:14,Closed,New Hire Setup,Medium,Policy,J. Chen,24
+T-20567,2026-07-29 03:39,2026-07-29 04:51,Closed,Password / Account Lockout,Low,Legal,A. Rivera,72
+T-20029,2026-07-29 12:23,2026-07-30 11:29,Closed,Hardware Failure,Medium,Legal,IT Intern,24
+T-20110,2026-07-29 22:45,2026-07-30 17:03,Closed,Software Install / Licensing,Low,Events,M. Okafor,72
+T-20309,2026-07-30 04:38,2026-07-30 12:44,Closed,Network / VPN,Low,Policy,IT Intern,72
+T-20553,2026-07-30 05:44,2026-07-30 08:08,Closed,Teams / Video Conferencing,Medium,Events,IT Intern,24
+T-20208,2026-07-30 18:19,2026-08-02 04:19,Closed,Hardware Failure,Low,Communications,M. Okafor,72
+T-20494,2026-07-31 03:18,2026-07-31 14:12,Closed,Network / VPN,Medium,Membership,J. Chen,24
+T-20021,2026-07-31 07:40,2026-07-31 11:46,Closed,Email / Microsoft 365,Low,Policy,M. Okafor,72
+T-20599,2026-07-31 09:47,2026-07-31 12:47,Closed,Printer / Peripheral,Low,HR,M. Okafor,72
+T-20204,2026-07-31 10:56,2026-07-31 17:20,Closed,Email / Microsoft 365,Medium,Membership,IT Intern,24
+T-20225,2026-07-31 11:07,2026-07-31 11:55,Closed,Password / Account Lockout,Medium,Events,A. Rivera,24
+T-20240,2026-07-31 11:27,2026-07-31 15:39,Closed,Email / Microsoft 365,High,Legal,M. Okafor,8
+T-20612,2026-07-31 11:31,2026-07-31 14:49,Closed,Email / Microsoft 365,Low,Finance,M. Okafor,72
+T-20503,2026-07-31 15:06,2026-08-03 09:00,Closed,New Hire Setup,Low,HR,J. Chen,72
+T-20135,2026-07-31 15:25,2026-08-01 00:55,Closed,Email / Microsoft 365,Low,Events,J. Chen,72
+T-20570,2026-07-31 19:02,2026-08-01 14:56,Closed,Hardware Failure,High,Legal,J. Chen,8
+T-20409,2026-07-31 22:02,2026-07-31 23:38,Closed,Email / Microsoft 365,Medium,Events,IT Intern,24
+T-20410,2026-08-01 00:30,2026-08-01 22:36,Closed,Hardware Failure,Low,IT,M. Okafor,72
+T-20505,2026-08-03 03:57,2026-08-03 14:09,Closed,Email / Microsoft 365,Low,Communications,M. Okafor,72
+T-20556,2026-08-03 15:06,2026-08-06 08:36,Closed,Hardware Failure,Low,Events,IT Intern,72
+T-20037,2026-08-03 18:12,2026-08-03 22:12,Closed,Network / VPN,Medium,IT,M. Okafor,24
+T-20574,2026-08-04 03:04,2026-08-04 07:58,Closed,Teams / Video Conferencing,Medium,Legal,IT Intern,24
+T-20019,2026-08-04 06:52,2026-08-04 09:28,Closed,Email / Microsoft 365,Medium,Membership,A. Rivera,24
+T-20213,2026-08-04 09:55,2026-08-04 16:19,Closed,Network / VPN,High,Events,M. Okafor,8
+T-20469,2026-08-04 23:23,2026-08-05 00:23,Closed,Email / Microsoft 365,High,Legal,A. Rivera,8
+T-20314,2026-08-05 00:53,2026-08-05 01:29,Closed,Password / Account Lockout,Low,Finance,J. Chen,72
+T-20312,2026-08-05 04:27,2026-08-05 05:27,Closed,Email / Microsoft 365,Medium,IT,A. Rivera,24
+T-20635,2026-08-05 08:26,2026-08-05 17:26,Closed,Email / Microsoft 365,Medium,Finance,M. Okafor,24
+T-20282,2026-08-05 13:52,2026-08-05 15:04,Closed,Software Install / Licensing,High,Membership,J. Chen,8
+T-20214,2026-08-05 20:33,2026-08-06 07:21,Closed,New Hire Setup,Critical,Legal,J. Chen,4
+T-20234,2026-08-06 03:50,2026-08-06 11:50,Closed,Printer / Peripheral,Low,Legal,M. Okafor,72
+T-20545,2026-08-06 07:44,2026-08-08 10:38,Closed,Hardware Failure,Low,Membership,M. Okafor,72
+T-20058,2026-08-06 12:57,2026-08-06 16:39,Closed,Email / Microsoft 365,High,Legal,IT Intern,8
+T-20101,2026-08-06 17:24,2026-08-06 18:30,Closed,Password / Account Lockout,Low,HR,IT Intern,72
+T-20149,2026-08-07 01:28,2026-08-07 01:52,Closed,Password / Account Lockout,High,HR,A. Rivera,8
+T-20020,2026-08-07 04:30,2026-08-07 06:18,Closed,Password / Account Lockout,Medium,Finance,A. Rivera,24
+T-20562,2026-08-07 06:27,2026-08-07 12:33,Closed,Printer / Peripheral,Low,Membership,IT Intern,72
+T-20171,2026-08-07 08:02,2026-08-08 17:32,Closed,Software Install / Licensing,Low,HR,A. Rivera,72
+T-20082,2026-08-07 13:32,2026-08-07 22:56,Closed,Printer / Peripheral,Low,Communications,IT Intern,72
+T-20076,2026-08-07 13:41,,Open,Hardware Failure,Medium,Communications,M. Okafor,24
+T-20160,2026-08-07 15:13,2026-08-07 19:31,Closed,Printer / Peripheral,Low,HR,J. Chen,72
+T-20614,2026-08-07 19:46,2026-08-07 22:58,Closed,Teams / Video Conferencing,Medium,Events,IT Intern,24
+T-20207,2026-08-07 21:29,,Open,Password / Account Lockout,Medium,HR,M. Okafor,24
+T-20361,2026-08-08 21:35,2026-08-08 22:41,Closed,Password / Account Lockout,Medium,IT,A. Rivera,24
+T-20622,2026-08-10 04:18,2026-08-10 20:54,Closed,Offboarding,Medium,Events,M. Okafor,24
+T-20389,2026-08-10 17:38,2026-08-10 20:56,Closed,Network / VPN,Medium,HR,IT Intern,24
+T-20049,2026-08-10 22:24,2026-08-11 07:24,Closed,Email / Microsoft 365,Medium,HR,IT Intern,24
+T-20313,2026-08-10 23:46,2026-08-11 00:04,Closed,Password / Account Lockout,Medium,Communications,J. Chen,24
+T-20563,2026-08-11 08:43,2026-08-11 10:25,Closed,Printer / Peripheral,High,Events,IT Intern,8
+T-20401,2026-08-11 09:47,2026-08-11 10:11,Closed,Network / VPN,High,Policy,A. Rivera,8
+T-20414,2026-08-11 10:37,,In Progress,Password / Account Lockout,Low,Membership,IT Intern,72
+T-20257,2026-08-11 19:14,2026-08-11 21:02,Closed,Email / Microsoft 365,High,Membership,J. Chen,8
+T-20087,2026-08-12 01:54,2026-08-13 02:30,Closed,New Hire Setup,Medium,HR,IT Intern,24
+T-20216,2026-08-12 03:42,2026-08-14 01:24,Closed,New Hire Setup,Medium,HR,J. Chen,24
+T-20605,2026-08-12 17:24,2026-08-12 18:00,Closed,Password / Account Lockout,Medium,Policy,J. Chen,24
+T-20636,2026-08-13 11:38,2026-08-13 21:26,Closed,Email / Microsoft 365,Medium,Communications,A. Rivera,24
+T-20615,2026-08-14 01:32,2026-08-14 01:50,Closed,Password / Account Lockout,Medium,HR,J. Chen,24
+T-20609,2026-08-14 01:51,2026-08-14 04:03,Closed,Email / Microsoft 365,Medium,Communications,IT Intern,24
+T-20181,2026-08-14 05:41,2026-08-14 06:29,Closed,Password / Account Lockout,Low,Policy,M. Okafor,72
+T-20403,2026-08-14 10:24,2026-08-15 02:00,Closed,New Hire Setup,Critical,HR,A. Rivera,4
+T-20375,2026-08-14 13:14,2026-08-15 12:20,Closed,Software Install / Licensing,Low,Membership,IT Intern,72
+T-20479,2026-08-14 17:30,2026-08-14 19:24,Closed,Network / VPN,Medium,HR,J. Chen,24
+T-20261,2026-08-14 17:51,,In Progress,Email / Microsoft 365,Low,Legal,M. Okafor,72
+T-20381,2026-08-14 18:56,2026-08-15 00:44,Closed,Printer / Peripheral,Low,Finance,M. Okafor,72
+T-20575,2026-08-14 20:29,2026-08-15 08:23,Closed,Software Install / Licensing,Medium,Membership,M. Okafor,24
+T-20230,2026-08-15 03:12,2026-08-16 08:18,Closed,Offboarding,Low,Membership,A. Rivera,72
+T-20579,2026-08-15 12:50,2026-08-15 20:32,Closed,Hardware Failure,High,Legal,IT Intern,8
+T-20279,2026-08-15 18:01,2026-08-16 03:19,Closed,Software Install / Licensing,Medium,Membership,J. Chen,24
+T-20618,2026-08-16 15:12,2026-08-17 03:30,Closed,Offboarding,Medium,Communications,IT Intern,24
+T-20598,2026-08-16 17:07,2026-08-16 19:13,Closed,Teams / Video Conferencing,Low,Events,A. Rivera,72
+T-20157,2026-08-17 09:16,2026-08-18 04:04,Closed,Software Install / Licensing,Medium,Events,IT Intern,24
+T-20070,2026-08-17 18:44,2026-08-18 06:26,Closed,Software Install / Licensing,High,Policy,J. Chen,8
+T-20277,2026-08-17 19:00,2026-08-18 09:00,Closed,Email / Microsoft 365,Low,IT,M. Okafor,72
+T-20366,2026-08-17 19:02,2026-08-17 21:02,Closed,Password / Account Lockout,Medium,Events,A. Rivera,24
+T-20233,2026-08-17 19:56,2026-08-17 23:08,Closed,Network / VPN,Medium,Events,IT Intern,24
+T-20487,2026-08-18 04:58,2026-08-18 10:22,Closed,Email / Microsoft 365,Medium,HR,IT Intern,24
+T-20327,2026-08-18 13:23,2026-08-19 00:35,Closed,Offboarding,High,IT,J. Chen,8
+T-20232,2026-08-18 18:38,2026-08-19 00:26,Closed,Network / VPN,High,Communications,M. Okafor,8
+T-20411,2026-08-20 11:41,2026-08-20 12:35,Closed,Password / Account Lockout,Medium,Finance,A. Rivera,24
+T-20471,2026-08-20 14:04,2026-08-20 20:52,Closed,Email / Microsoft 365,Medium,Legal,J. Chen,24
+T-20462,2026-08-20 18:37,2026-08-20 19:19,Closed,Password / Account Lockout,High,Policy,A. Rivera,8
+T-20188,2026-08-21 00:48,2026-08-21 04:12,Closed,Printer / Peripheral,High,Membership,IT Intern,8
+T-20380,2026-08-21 00:52,2026-08-21 02:40,Closed,Email / Microsoft 365,High,Policy,M. Okafor,8
+T-20305,2026-08-21 03:08,2026-08-21 04:50,Closed,Password / Account Lockout,Low,Events,A. Rivera,72
+T-20378,2026-08-21 03:18,2026-08-21 08:48,Closed,Printer / Peripheral,Medium,HR,A. Rivera,24
+T-20089,2026-08-21 04:08,2026-08-21 10:26,Closed,Network / VPN,Medium,Events,IT Intern,24
+T-20472,2026-08-21 06:27,2026-08-21 08:09,Closed,Password / Account Lockout,Medium,IT,A. Rivera,24
+T-20092,2026-08-21 07:43,2026-08-21 08:37,Closed,Password / Account Lockout,Medium,HR,IT Intern,24
+T-20346,2026-08-21 11:04,2026-08-22 10:04,Closed,Software Install / Licensing,Medium,HR,A. Rivera,24
+T-20529,2026-08-21 13:37,2026-08-21 21:55,Closed,Software Install / Licensing,Medium,IT,A. Rivera,24
+T-20555,2026-08-23 09:48,2026-08-23 12:42,Closed,Software Install / Licensing,Low,Finance,M. Okafor,72
+T-20125,2026-08-24 07:20,2026-08-24 14:08,Closed,Software Install / Licensing,Low,Communications,IT Intern,72
+T-20425,2026-08-24 14:51,2026-08-24 17:21,Closed,Network / VPN,High,Events,IT Intern,8
+T-20542,2026-08-24 15:11,2026-08-25 07:11,Closed,Software Install / Licensing,Medium,Events,J. Chen,24
+T-20183,2026-08-25 07:13,2026-08-25 14:37,Closed,Offboarding,High,Membership,J. Chen,8
+T-20488,2026-08-25 10:55,2026-08-25 20:25,Closed,Email / Microsoft 365,Medium,Legal,J. Chen,24
+T-20325,2026-08-25 14:41,2026-08-25 18:23,Closed,Network / VPN,Low,Policy,M. Okafor,72
+T-20352,2026-08-25 19:34,2026-08-25 20:22,Closed,Password / Account Lockout,High,IT,J. Chen,8
+T-20106,2026-08-26 01:16,2026-08-26 14:10,Closed,Hardware Failure,Medium,Policy,A. Rivera,24
+T-20594,2026-08-26 05:07,2026-08-26 05:55,Closed,Email / Microsoft 365,Low,Finance,J. Chen,72
+T-20102,2026-08-26 09:22,2026-08-26 22:58,Closed,Software Install / Licensing,High,Membership,IT Intern,8
+T-20510,2026-08-26 14:25,2026-08-27 01:19,Closed,Network / VPN,Low,Events,M. Okafor,72
+T-20146,2026-08-26 21:30,2026-08-26 21:36,Closed,Teams / Video Conferencing,Critical,HR,A. Rivera,4
+T-20613,2026-08-27 01:05,2026-08-27 03:05,Closed,Software Install / Licensing,Critical,Membership,A. Rivera,4
+T-20132,2026-08-27 06:16,2026-08-27 11:10,Closed,Network / VPN,Low,Policy,IT Intern,72
+T-20027,2026-08-27 14:23,,Open,Printer / Peripheral,Medium,Policy,A. Rivera,24
+T-20239,2026-08-27 23:00,2026-08-28 03:12,Closed,Email / Microsoft 365,Medium,Finance,J. Chen,24
+T-20100,2026-08-28 01:14,2026-08-28 12:38,Closed,Email / Microsoft 365,Low,Legal,A. Rivera,72
+T-20444,2026-08-28 05:27,2026-08-28 08:51,Closed,Printer / Peripheral,Low,Policy,A. Rivera,72
+T-20278,2026-08-28 06:04,2026-08-28 06:52,Closed,Password / Account Lockout,Low,Legal,J. Chen,72
+T-20508,2026-08-28 06:14,2026-08-28 08:08,Closed,Password / Account Lockout,Low,Policy,M. Okafor,72
+T-20446,2026-08-28 08:26,2026-08-28 14:08,Closed,Network / VPN,Medium,IT,J. Chen,24
+T-20339,2026-08-28 17:38,2026-08-28 18:02,Closed,Password / Account Lockout,Medium,Legal,M. Okafor,24
+T-20445,2026-08-28 21:10,2026-08-30 16:10,Closed,Hardware Failure,Low,HR,M. Okafor,72
+T-20236,2026-08-28 21:18,2026-08-29 03:54,Closed,Email / Microsoft 365,Low,Legal,A. Rivera,72
+T-20317,2026-08-28 21:50,2026-08-29 11:50,Closed,Offboarding,Low,Communications,A. Rivera,72
+T-20452,2026-08-28 23:43,2026-08-29 03:25,Closed,Software Install / Licensing,Medium,Membership,IT Intern,24
+T-20211,2026-08-29 10:38,2026-08-29 11:26,Closed,Password / Account Lockout,Medium,Legal,A. Rivera,24
+T-20512,2026-08-30 05:26,2026-08-30 06:50,Closed,Password / Account Lockout,Medium,Policy,IT Intern,24
+T-20418,2026-08-31 01:08,2026-08-31 02:14,Closed,Password / Account Lockout,Low,Finance,IT Intern,72
+T-20617,2026-08-31 02:54,,In Progress,Password / Account Lockout,Low,Membership,IT Intern,72
+T-20420,2026-08-31 10:42,2026-08-31 14:18,Closed,Teams / Video Conferencing,High,Policy,A. Rivera,8
+T-20254,2026-08-31 21:05,2026-08-31 22:17,Closed,Password / Account Lockout,Medium,HR,A. Rivera,24
+T-20400,2026-09-01 04:58,2026-09-01 16:34,Closed,Network / VPN,Medium,Events,M. Okafor,24
+T-20442,2026-09-01 17:49,2026-09-03 02:55,Closed,Offboarding,Low,HR,J. Chen,72
+T-20307,2026-09-02 01:33,2026-09-02 06:39,Closed,Network / VPN,High,Membership,J. Chen,8
+T-20250,2026-09-02 12:06,2026-09-02 12:12,Closed,Password / Account Lockout,Critical,HR,IT Intern,4
+T-20109,2026-09-02 12:39,2026-09-03 08:09,Closed,Offboarding,Medium,IT,IT Intern,24
+T-20355,2026-09-03 00:47,2026-09-03 01:05,Closed,Password / Account Lockout,Medium,Policy,IT Intern,24
+T-20455,2026-09-03 09:23,2026-09-03 18:11,Closed,Network / VPN,Medium,Membership,J. Chen,24
+T-20246,2026-09-03 12:11,2026-09-03 21:59,Closed,Email / Microsoft 365,Medium,Events,IT Intern,24
+T-20290,2026-09-03 13:25,2026-09-03 13:43,Closed,Password / Account Lockout,Low,HR,IT Intern,72
+T-20046,2026-09-03 16:34,2026-09-04 02:28,Closed,Software Install / Licensing,Low,Finance,M. Okafor,72
+T-20158,2026-09-03 17:35,2026-09-04 00:41,Closed,Network / VPN,Medium,Finance,J. Chen,24
+T-20493,2026-09-03 21:56,2026-09-05 12:02,Closed,New Hire Setup,Low,Policy,IT Intern,72
+T-20189,2026-09-04 05:14,2026-09-04 06:08,Closed,Password / Account Lockout,High,Legal,M. Okafor,8
+T-20502,2026-09-04 10:25,2026-09-04 10:55,Closed,Network / VPN,High,Legal,A. Rivera,8
+T-20272,2026-09-04 13:09,2026-09-04 14:45,Closed,Password / Account Lockout,Low,Communications,IT Intern,72
+T-20523,2026-09-04 16:47,2026-09-04 17:41,Closed,Password / Account Lockout,High,Finance,IT Intern,8
+T-20350,2026-09-04 17:56,2026-09-05 03:02,Closed,Software Install / Licensing,High,Communications,IT Intern,8
+T-20196,2026-09-04 19:50,2026-09-05 10:44,Closed,Network / VPN,Low,Membership,IT Intern,72
+T-20001,2026-09-04 21:43,2026-09-04 22:43,Closed,Email / Microsoft 365,Medium,Membership,J. Chen,24
+T-20079,2026-09-05 16:56,2026-09-05 23:50,Closed,Network / VPN,High,HR,IT Intern,8
+T-20495,2026-09-07 00:22,2026-09-09 08:10,Closed,Hardware Failure,Medium,Events,M. Okafor,24
+T-20022,2026-09-07 18:52,2026-09-07 19:52,Closed,Network / VPN,Medium,Finance,M. Okafor,24
+T-20192,2026-09-08 08:32,2026-09-08 10:32,Closed,Email / Microsoft 365,Medium,Policy,J. Chen,24
+T-20597,2026-09-08 12:25,2026-09-08 13:31,Closed,Password / Account Lockout,Low,Finance,J. Chen,72
+T-20568,2026-09-08 13:06,2026-09-08 17:06,Closed,Network / VPN,Critical,Finance,J. Chen,4
+T-20485,2026-09-09 06:50,2026-09-09 08:32,Closed,Password / Account Lockout,Medium,Communications,J. Chen,24
+T-20349,2026-09-09 14:51,2026-09-09 17:03,Closed,Password / Account Lockout,Low,Events,A. Rivera,72
+T-20528,2026-09-09 15:25,2026-09-09 16:19,Closed,Password / Account Lockout,Medium,Finance,A. Rivera,24
+T-20362,2026-09-09 22:06,2026-09-10 06:48,Closed,Printer / Peripheral,Low,Policy,A. Rivera,72
+T-20634,2026-09-09 23:43,2026-09-10 01:55,Closed,Printer / Peripheral,Critical,Membership,M. Okafor,4
+T-20048,2026-09-10 05:46,2026-09-10 08:52,Closed,Email / Microsoft 365,Medium,Events,IT Intern,24
+T-20251,2026-09-10 15:01,2026-09-10 15:55,Closed,Network / VPN,High,Communications,M. Okafor,8
+T-20154,2026-09-10 19:48,2026-09-10 21:24,Closed,Password / Account Lockout,Low,Finance,J. Chen,72
+T-20067,2026-09-11 02:25,2026-09-12 01:43,Closed,Software Install / Licensing,Low,Legal,IT Intern,72
+T-20141,2026-09-11 05:43,2026-09-11 15:07,Closed,Email / Microsoft 365,Low,Events,IT Intern,72
+T-20316,2026-09-11 06:51,2026-09-11 10:45,Closed,Network / VPN,Medium,Communications,J. Chen,24
+T-20115,2026-09-11 07:02,2026-09-11 15:38,Closed,Email / Microsoft 365,Medium,HR,A. Rivera,24
+T-20441,2026-09-11 09:17,2026-09-11 12:35,Closed,Teams / Video Conferencing,Medium,Legal,A. Rivera,24
+T-20456,2026-09-11 14:05,2026-09-11 22:29,Closed,Email / Microsoft 365,Low,HR,IT Intern,72
+T-20514,2026-09-11 17:02,2026-09-11 18:20,Closed,Password / Account Lockout,Low,Events,M. Okafor,72
+T-20294,2026-09-11 19:17,2026-09-12 06:53,Closed,New Hire Setup,Medium,Communications,J. Chen,24
+T-20481,2026-09-11 20:16,2026-09-12 06:52,Closed,Offboarding,High,Communications,A. Rivera,8
+T-20117,2026-09-11 21:08,2026-09-11 21:20,Closed,Password / Account Lockout,Critical,Membership,A. Rivera,4
+T-20111,2026-09-11 21:44,2026-09-12 11:26,Closed,Software Install / Licensing,High,Policy,IT Intern,8
+T-20499,2026-09-14 05:07,2026-09-14 05:43,Closed,Teams / Video Conferencing,Medium,Finance,IT Intern,24
+T-20131,2026-09-14 13:27,2026-09-15 01:57,Closed,Network / VPN,Low,Events,A. Rivera,72
+T-20249,2026-09-15 01:19,2026-09-15 02:07,Closed,Printer / Peripheral,Medium,Membership,M. Okafor,24
+T-20611,2026-09-15 13:48,2026-09-15 14:54,Closed,Password / Account Lockout,High,Communications,IT Intern,8
+T-20224,2026-09-15 16:13,2026-09-15 19:13,Closed,Network / VPN,Low,HR,J. Chen,72
+T-20144,2026-09-15 19:33,2026-09-15 22:33,Closed,Offboarding,Critical,Legal,M. Okafor,4
+T-20017,2026-09-15 19:55,2026-09-18 05:13,Closed,Hardware Failure,Medium,Finance,J. Chen,24
+T-20042,2026-09-16 02:36,2026-09-17 08:48,Closed,Offboarding,Low,Events,M. Okafor,72
+T-20480,2026-09-16 03:30,2026-09-16 04:36,Closed,Password / Account Lockout,Low,Policy,A. Rivera,72
+T-20032,2026-09-16 18:48,2026-09-16 20:12,Closed,Network / VPN,Low,Legal,A. Rivera,72
+T-20293,2026-09-17 07:07,2026-09-17 09:01,Closed,Printer / Peripheral,Low,Communications,M. Okafor,72
+T-20068,2026-09-17 13:33,2026-09-17 14:15,Closed,Password / Account Lockout,Medium,IT,IT Intern,24
+T-20077,2026-09-17 13:39,2026-09-17 15:57,Closed,Email / Microsoft 365,High,HR,J. Chen,8
+T-20537,2026-09-17 14:19,2026-09-18 02:19,Closed,Email / Microsoft 365,Low,Legal,J. Chen,72
+T-20392,2026-09-17 16:58,2026-09-17 18:16,Closed,Printer / Peripheral,Critical,Finance,J. Chen,4
+T-20491,2026-09-18 00:37,2026-09-18 01:37,Closed,Password / Account Lockout,Low,HR,IT Intern,72
+T-20145,2026-09-18 08:26,2026-09-18 12:32,Closed,Email / Microsoft 365,Medium,HR,M. Okafor,24
+T-20080,2026-09-18 08:33,2026-09-18 10:15,Closed,Teams / Video Conferencing,Medium,Membership,IT Intern,24
+T-20193,2026-09-18 19:22,2026-09-19 07:52,Closed,Offboarding,High,Events,J. Chen,8
+T-20430,2026-09-18 20:03,2026-09-18 22:03,Closed,Network / VPN,High,Communications,M. Okafor,8
+T-20152,2026-09-18 21:40,2026-09-19 13:40,Closed,Hardware Failure,High,Legal,IT Intern,8
+T-20546,2026-09-18 22:12,2026-09-19 08:48,Closed,New Hire Setup,Critical,Events,A. Rivera,4
+T-20150,2026-09-19 12:02,2026-09-19 20:50,Closed,Network / VPN,Medium,Events,IT Intern,24
+T-20580,2026-09-20 16:07,2026-09-20 17:13,Closed,Password / Account Lockout,Medium,HR,J. Chen,24
+T-20559,2026-09-21 20:31,2026-09-22 07:37,Closed,Network / VPN,Medium,Policy,J. Chen,24
+T-20289,2026-09-22 00:15,2026-09-22 04:51,Closed,Software Install / Licensing,Low,Legal,J. Chen,72
+T-20241,2026-09-22 03:42,2026-09-22 12:00,Closed,Teams / Video Conferencing,Low,Events,M. Okafor,72
+T-20028,2026-09-22 17:07,2026-09-26 07:31,Closed,Hardware Failure,Low,Communications,M. Okafor,72
+T-20507,2026-09-22 19:05,2026-09-25 01:05,Closed,Hardware Failure,Low,Communications,M. Okafor,72
+T-20509,2026-09-22 19:45,2026-09-22 23:03,Closed,Network / VPN,Medium,Events,M. Okafor,24
+T-20264,2026-09-23 07:39,2026-09-24 07:15,Closed,Hardware Failure,High,Events,M. Okafor,8
+T-20399,2026-09-23 11:10,2026-09-24 05:46,Closed,Software Install / Licensing,Low,Communications,M. Okafor,72
+T-20338,2026-09-23 16:45,2026-09-23 17:33,Closed,Teams / Video Conferencing,Medium,HR,IT Intern,24
+T-20112,2026-09-24 22:14,2026-09-25 04:32,Closed,Hardware Failure,Low,Legal,IT Intern,72
+T-20169,2026-09-24 22:43,2026-09-25 01:19,Closed,Network / VPN,Medium,Membership,A. Rivera,24
+T-20073,2026-09-25 00:25,2026-09-25 11:25,Closed,Email / Microsoft 365,Low,Membership,IT Intern,72
+T-20337,2026-09-25 02:34,2026-09-25 18:46,Closed,New Hire Setup,Low,IT,A. Rivera,72
+T-20606,2026-09-25 03:13,2026-09-25 07:07,Closed,Offboarding,Critical,Events,M. Okafor,4
+T-20543,2026-09-25 03:43,2026-09-25 04:19,Closed,Printer / Peripheral,Medium,Events,A. Rivera,24
+T-20517,2026-09-25 09:56,2026-09-25 20:14,Closed,Printer / Peripheral,Low,Policy,IT Intern,72
+T-20292,2026-09-25 13:18,2026-09-25 17:06,Closed,Teams / Video Conferencing,Medium,HR,M. Okafor,24
+T-20439,2026-09-25 13:47,2026-09-26 08:11,Closed,Software Install / Licensing,Medium,Events,IT Intern,24
+T-20057,2026-09-25 16:06,2026-09-27 08:24,Closed,New Hire Setup,Low,HR,J. Chen,72
+T-20591,2026-09-25 20:46,2026-09-27 09:58,Closed,New Hire Setup,Low,Communications,A. Rivera,72
+T-20407,2026-09-25 22:03,2026-09-26 02:39,Closed,Printer / Peripheral,Medium,Policy,A. Rivera,24
+T-20603,2026-09-27 03:58,2026-09-27 16:46,Closed,Software Install / Licensing,Medium,Policy,J. Chen,24
+T-20003,2026-09-27 06:06,2026-09-27 08:42,Closed,Printer / Peripheral,Medium,HR,IT Intern,24
+T-20091,2026-09-27 23:45,2026-09-28 09:39,Closed,Software Install / Licensing,Low,IT,M. Okafor,72
+T-20522,2026-09-28 02:51,2026-09-28 04:33,Closed,Password / Account Lockout,Medium,Membership,M. Okafor,24
+T-20161,2026-09-28 15:47,2026-09-28 18:41,Closed,Teams / Video Conferencing,High,Membership,A. Rivera,8
+T-20034,2026-09-28 18:53,2026-09-28 19:11,Closed,Password / Account Lockout,High,Policy,IT Intern,8
+T-20331,2026-09-28 21:51,2026-09-28 22:27,Closed,Password / Account Lockout,High,Policy,J. Chen,8
+T-20116,2026-09-28 22:49,2026-09-29 06:01,Closed,Email / Microsoft 365,Medium,IT,A. Rivera,24
+T-20584,2026-09-28 22:51,2026-09-28 23:51,Closed,Password / Account Lockout,Medium,Events,A. Rivera,24
+T-20284,2026-09-29 01:49,2026-09-30 01:49,Closed,Offboarding,Low,Events,A. Rivera,72
+T-20534,2026-09-29 07:23,2026-09-29 17:53,Closed,Hardware Failure,Medium,Communications,A. Rivera,24
+T-20421,2026-09-29 07:48,2026-09-30 07:18,Closed,Software Install / Licensing,Medium,Events,A. Rivera,24
+T-20541,2026-09-29 13:22,2026-09-29 16:40,Closed,Network / VPN,Medium,Policy,J. Chen,24
+T-20005,2026-09-30 04:49,2026-09-30 21:37,Closed,Software Install / Licensing,Medium,Events,J. Chen,24
+T-20631,2026-09-30 06:00,2026-09-30 15:12,Closed,Email / Microsoft 365,Low,Communications,IT Intern,72
+T-20496,2026-09-30 07:38,2026-09-30 08:32,Closed,Password / Account Lockout,Medium,Legal,M. Okafor,24
+T-20114,2026-09-30 10:12,2026-09-30 12:24,Closed,Password / Account Lockout,Low,HR,M. Okafor,72
+T-20041,2026-09-30 16:15,,Open,Hardware Failure,Low,Legal,J. Chen,72
+T-20024,2026-10-01 05:45,2026-10-01 18:15,Closed,Software Install / Licensing,High,Communications,J. Chen,8
+T-20187,2026-10-01 11:02,2026-10-01 11:56,Closed,Network / VPN,Critical,HR,M. Okafor,4
+T-20588,2026-10-02 01:20,2026-10-02 02:14,Closed,Password / Account Lockout,Medium,Finance,IT Intern,24
+T-20558,2026-10-02 06:15,2026-10-02 22:27,Closed,Hardware Failure,Medium,Membership,IT Intern,24
+T-20383,2026-10-02 09:23,2026-10-02 20:53,Closed,Software Install / Licensing,High,Finance,M. Okafor,8
+T-20527,2026-10-02 11:07,2026-10-02 16:19,Closed,Teams / Video Conferencing,Medium,Legal,M. Okafor,24
+T-20071,2026-10-02 11:23,2026-10-02 13:05,Closed,Printer / Peripheral,Low,Legal,A. Rivera,72
+T-20267,2026-10-02 21:40,2026-10-03 05:46,Closed,Teams / Video Conferencing,Low,Events,IT Intern,72
+T-20281,2026-10-02 22:29,2026-10-05 11:11,Closed,Hardware Failure,Medium,Policy,A. Rivera,24
+T-20564,2026-10-03 07:34,2026-10-04 01:10,Closed,Software Install / Licensing,Low,Communications,M. Okafor,72
+T-20621,2026-10-05 09:26,2026-10-05 13:56,Closed,Email / Microsoft 365,Medium,Membership,A. Rivera,24
+T-20386,2026-10-05 12:22,2026-10-06 11:22,Closed,Hardware Failure,High,IT,J. Chen,8
+T-20167,2026-10-06 03:23,2026-10-06 03:35,Closed,Password / Account Lockout,High,IT,A. Rivera,8
+T-20321,2026-10-06 08:03,2026-10-06 12:21,Closed,Network / VPN,Medium,Membership,IT Intern,24
+T-20134,2026-10-06 19:51,2026-10-06 22:45,Closed,Email / Microsoft 365,Critical,Membership,J. Chen,4
+T-20166,2026-10-07 20:15,2026-10-07 23:39,Closed,Network / VPN,Medium,Finance,M. Okafor,24
+T-20274,2026-10-08 01:17,2026-10-08 02:29,Closed,Teams / Video Conferencing,Medium,Legal,A. Rivera,24
+T-20369,2026-10-08 10:56,2026-10-08 14:26,Closed,Printer / Peripheral,Medium,HR,J. Chen,24
+T-20484,2026-10-08 12:05,2026-10-08 22:35,Closed,Software Install / Licensing,High,Legal,J. Chen,8
+T-20226,2026-10-09 04:02,2026-10-09 05:32,Closed,Network / VPN,Medium,Membership,M. Okafor,24
+T-20497,2026-10-09 04:29,2026-10-09 09:53,Closed,Network / VPN,High,Events,A. Rivera,8
+T-20539,2026-10-09 05:20,2026-10-09 08:56,Closed,Email / Microsoft 365,Medium,Communications,A. Rivera,24
+T-20623,2026-10-09 05:59,2026-10-09 12:47,Closed,Email / Microsoft 365,Medium,Communications,A. Rivera,24
+T-20036,2026-10-09 08:27,2026-10-09 09:45,Closed,Printer / Peripheral,Medium,Finance,M. Okafor,24
+T-20395,2026-10-09 10:13,2026-10-09 13:19,Closed,Offboarding,Medium,Events,J. Chen,24
+T-20319,2026-10-09 12:13,2026-10-09 17:37,Closed,Printer / Peripheral,Low,HR,J. Chen,72
+T-20265,2026-10-09 15:29,2026-10-09 17:17,Closed,Network / VPN,Low,Communications,IT Intern,72
+T-20526,2026-10-09 15:36,2026-10-09 16:06,Closed,Password / Account Lockout,Critical,Membership,A. Rivera,4
+T-20099,2026-10-09 17:18,2026-10-09 23:36,Closed,Printer / Peripheral,Medium,Communications,IT Intern,24
+T-20287,2026-10-09 20:04,2026-10-10 07:34,Closed,Software Install / Licensing,High,Events,M. Okafor,8
+T-20075,2026-10-09 21:10,,Open,Email / Microsoft 365,Low,Communications,M. Okafor,72
+T-20365,2026-10-09 21:48,2026-10-09 22:12,Closed,Password / Account Lockout,Medium,Communications,A. Rivera,24
+T-20431,2026-10-11 07:08,2026-10-11 08:20,Closed,Password / Account Lockout,Low,Communications,M. Okafor,72
+T-20262,2026-10-11 14:26,2026-10-11 19:08,Closed,Teams / Video Conferencing,Low,Legal,M. Okafor,72
+T-20237,2026-10-12 02:42,2026-10-12 07:24,Closed,Email / Microsoft 365,High,Membership,A. Rivera,8
+T-20066,2026-10-12 13:13,2026-10-12 15:49,Closed,Email / Microsoft 365,High,Legal,M. Okafor,8
+T-20276,2026-10-12 20:11,2026-10-12 20:47,Closed,Password / Account Lockout,High,IT,M. Okafor,8
+T-20151,2026-10-12 21:44,2026-10-14 13:26,Closed,New Hire Setup,Medium,HR,A. Rivera,24
+T-20148,2026-10-12 22:19,2026-10-14 14:13,Closed,Hardware Failure,High,Events,A. Rivera,8
+T-20006,2026-10-13 19:43,2026-10-14 04:25,Closed,Network / VPN,Medium,Membership,IT Intern,24
+T-20108,2026-10-14 11:09,2026-10-14 12:27,Closed,Password / Account Lockout,Medium,Legal,M. Okafor,24
+T-20062,2026-10-14 11:15,2026-10-14 23:51,Closed,New Hire Setup,Medium,Legal,M. Okafor,24
+T-20090,2026-10-14 14:03,,Open,Teams / Video Conferencing,Medium,Legal,A. Rivera,24
+T-20637,2026-10-14 14:21,2026-10-14 21:09,Closed,Printer / Peripheral,Medium,Policy,A. Rivera,24
+T-20413,2026-10-15 04:06,2026-10-15 04:18,Closed,Password / Account Lockout,High,HR,J. Chen,8
+T-20137,2026-10-15 04:21,2026-10-15 05:27,Closed,Network / VPN,Medium,Communications,A. Rivera,24
+T-20243,2026-10-15 08:35,2026-10-15 23:59,Closed,Software Install / Licensing,Medium,Legal,IT Intern,24
+T-20025,2026-10-15 11:01,2026-10-15 16:25,Closed,Network / VPN,High,Communications,J. Chen,8
+T-20583,2026-10-16 04:31,2026-10-16 12:49,Closed,Email / Microsoft 365,Medium,Legal,J. Chen,24
+T-20026,2026-10-16 04:50,2026-10-16 07:08,Closed,Password / Account Lockout,Low,Finance,M. Okafor,72
+T-20516,2026-10-16 10:22,2026-10-16 12:04,Closed,Teams / Video Conferencing,Medium,IT,J. Chen,24
+T-20475,2026-10-16 12:32,2026-10-16 16:02,Closed,Teams / Video Conferencing,High,HR,M. Okafor,8
+T-20415,2026-10-16 13:26,2026-10-16 14:26,Closed,Password / Account Lockout,High,Membership,IT Intern,8
+T-20177,2026-10-16 16:50,2026-10-16 22:08,Closed,Network / VPN,High,Legal,IT Intern,8
+T-20065,2026-10-16 16:52,2026-10-16 17:04,Closed,Password / Account Lockout,Medium,Policy,IT Intern,24
+T-20121,2026-10-16 18:39,2026-10-16 20:21,Closed,Teams / Video Conferencing,High,Policy,J. Chen,8
+T-20053,2026-10-16 20:38,2026-10-18 01:50,Closed,New Hire Setup,Medium,Legal,A. Rivera,24
+T-20229,2026-10-16 21:50,2026-10-17 02:50,Closed,Email / Microsoft 365,Medium,Events,M. Okafor,24
+T-20423,2026-10-16 22:01,2026-10-16 22:31,Closed,Password / Account Lockout,Medium,Policy,J. Chen,24
+T-20359,2026-10-16 23:55,2026-10-17 15:07,Closed,Network / VPN,Low,Communications,J. Chen,72
+T-20334,2026-10-18 00:37,2026-10-18 03:55,Closed,Printer / Peripheral,Medium,IT,M. Okafor,24
+T-20586,2026-10-19 06:40,2026-10-19 12:10,Closed,Email / Microsoft 365,High,Communications,M. Okafor,8
+T-20209,2026-10-19 15:55,2026-10-20 15:01,Closed,Software Install / Licensing,Medium,Finance,M. Okafor,24
+T-20368,2026-10-19 19:40,2026-10-21 08:52,Closed,New Hire Setup,Medium,HR,IT Intern,24
+T-20266,2026-10-19 19:54,,Open,Printer / Peripheral,Low,Policy,J. Chen,72
+T-20458,2026-10-20 00:22,2026-10-20 01:28,Closed,Password / Account Lockout,Low,Finance,M. Okafor,72
+T-20203,2026-10-20 16:46,2026-10-20 17:10,Closed,Password / Account Lockout,Critical,HR,IT Intern,4
+T-20155,2026-10-21 01:24,2026-10-21 02:06,Closed,Password / Account Lockout,Critical,Communications,J. Chen,4
+T-20330,2026-10-21 01:41,2026-10-21 02:35,Closed,Email / Microsoft 365,Medium,Communications,M. Okafor,24
+T-20608,2026-10-21 07:26,2026-10-21 16:38,Closed,Software Install / Licensing,Low,Finance,J. Chen,72
+T-20396,2026-10-21 14:55,2026-10-21 15:19,Closed,Password / Account Lockout,Medium,HR,IT Intern,24
+T-20419,2026-10-21 22:29,2026-10-21 23:41,Closed,Email / Microsoft 365,Medium,Policy,M. Okafor,24
+T-20483,2026-10-22 02:00,2026-10-22 14:18,Closed,Software Install / Licensing,Low,Finance,M. Okafor,72
+T-20328,2026-10-22 09:38,2026-10-22 10:44,Closed,Password / Account Lockout,Medium,HR,IT Intern,24
+T-20063,2026-10-22 23:08,2026-10-23 05:14,Closed,Network / VPN,High,Legal,J. Chen,8
+T-20298,2026-10-23 01:40,2026-10-23 10:34,Closed,Printer / Peripheral,Low,Communications,J. Chen,72
+T-20573,2026-10-23 03:29,,Open,Printer / Peripheral,Medium,Events,J. Chen,24
+T-20185,2026-10-23 04:09,2026-10-23 09:45,Closed,Email / Microsoft 365,Medium,Policy,A. Rivera,24
+T-20308,2026-10-23 05:36,2026-10-23 05:54,Closed,Password / Account Lockout,High,Communications,A. Rivera,8
+T-20033,2026-10-23 07:18,2026-10-23 13:12,Closed,Software Install / Licensing,Medium,Events,J. Chen,24
+T-20200,2026-10-23 12:09,2026-10-23 12:39,Closed,Teams / Video Conferencing,High,IT,IT Intern,8
+T-20449,2026-10-23 12:26,2026-10-24 12:50,Closed,New Hire Setup,Medium,IT,IT Intern,24
+T-20260,2026-10-23 16:48,2026-10-23 21:48,Closed,Email / Microsoft 365,Medium,Finance,IT Intern,24
+T-20165,2026-10-23 16:54,2026-10-24 01:48,Closed,Network / VPN,Medium,Policy,IT Intern,24
+T-20178,2026-10-23 18:47,2026-10-24 07:41,Closed,Software Install / Licensing,High,HR,J. Chen,8
+T-20525,2026-10-23 20:29,2026-10-24 01:23,Closed,Network / VPN,Low,Finance,M. Okafor,72
+T-20084,2026-10-23 21:20,2026-10-23 23:08,Closed,Password / Account Lockout,Medium,Finance,J. Chen,24
+T-20404,2026-10-23 22:19,2026-10-24 01:37,Closed,Teams / Video Conferencing,High,Legal,A. Rivera,8
+T-20633,2026-10-24 23:38,2026-10-25 01:14,Closed,Password / Account Lockout,Medium,Finance,A. Rivera,24
+T-20626,2026-10-25 02:43,2026-10-25 12:43,Closed,Hardware Failure,Medium,IT,J. Chen,24
+T-20329,2026-10-25 10:38,2026-10-25 15:02,Closed,Offboarding,Medium,Membership,M. Okafor,24
+T-20201,2026-10-26 06:35,2026-10-27 09:53,Closed,New Hire Setup,Medium,Events,A. Rivera,24
+T-20604,2026-10-26 08:55,2026-10-26 09:25,Closed,Password / Account Lockout,High,Finance,A. Rivera,8
+T-20602,2026-10-26 21:51,2026-10-26 22:21,Closed,Password / Account Lockout,High,Membership,A. Rivera,8
+T-20088,2026-10-27 09:43,2026-10-27 10:07,Closed,Password / Account Lockout,High,Events,A. Rivera,8
+T-20064,2026-10-27 17:09,2026-10-28 22:15,Closed,Software Install / Licensing,Low,Legal,M. Okafor,72
+T-20142,2026-10-27 19:08,2026-10-28 23:26,Closed,Hardware Failure,Medium,Legal,A. Rivera,24
+T-20347,2026-10-27 19:52,2026-10-28 05:10,Closed,Network / VPN,Medium,Events,M. Okafor,24
+T-20504,2026-10-28 04:33,2026-10-28 05:39,Closed,Password / Account Lockout,Low,Events,A. Rivera,72
+T-20465,2026-10-28 09:32,2026-11-01 02:44,Closed,Hardware Failure,Low,Events,A. Rivera,72
+T-20176,2026-10-28 12:41,2026-10-28 20:35,Closed,Teams / Video Conferencing,Low,IT,A. Rivera,72
+T-20473,2026-10-28 13:10,2026-10-28 22:22,Closed,Printer / Peripheral,Low,Communications,M. Okafor,72
+T-20275,2026-10-28 17:04,2026-10-28 22:34,Closed,Network / VPN,Medium,Communications,J. Chen,24
+T-20122,2026-10-28 17:06,2026-10-29 00:48,Closed,Printer / Peripheral,Low,Legal,M. Okafor,72
+T-20620,2026-10-28 18:22,2026-10-28 21:04,Closed,Teams / Video Conferencing,High,Membership,M. Okafor,8
+T-20474,2026-10-28 23:31,2026-10-29 02:55,Closed,Software Install / Licensing,Low,Events,A. Rivera,72
+T-20628,2026-10-29 05:54,2026-10-29 07:00,Closed,Password / Account Lockout,Medium,Legal,J. Chen,24
+T-20184,2026-10-29 17:25,2026-10-30 01:49,Closed,Printer / Peripheral,Low,IT,IT Intern,72
+T-20159,2026-10-29 20:01,2026-10-29 21:25,Closed,Password / Account Lockout,Medium,Communications,IT Intern,24
+T-20129,2026-10-30 02:57,,In Progress,Teams / Video Conferencing,High,IT,J. Chen,8
+T-20402,2026-10-30 04:05,2026-10-30 10:41,Closed,Email / Microsoft 365,Medium,Communications,J. Chen,24
+T-20217,2026-10-30 10:06,2026-10-30 10:36,Closed,Password / Account Lockout,Low,Membership,J. Chen,72
+T-20270,2026-10-30 14:28,2026-10-31 16:52,Closed,Software Install / Licensing,Low,IT,A. Rivera,72
+T-20341,2026-10-30 15:21,2026-10-30 22:27,Closed,Software Install / Licensing,Critical,HR,IT Intern,4
+T-20018,2026-10-30 16:13,2026-10-30 22:55,Closed,Network / VPN,Medium,Finance,J. Chen,24
+T-20119,2026-10-30 16:18,2026-10-30 17:54,Closed,Printer / Peripheral,Medium,Legal,A. Rivera,24
+T-20156,2026-10-30 16:44,2026-10-30 18:20,Closed,Printer / Peripheral,Low,Policy,IT Intern,72
+T-20478,2026-10-30 18:20,2026-10-31 13:08,Closed,Offboarding,Medium,Communications,A. Rivera,24
+T-20607,2026-10-30 19:33,2026-10-31 19:03,Closed,Software Install / Licensing,Medium,HR,A. Rivera,24
+T-20291,2026-10-30 20:06,2026-10-31 05:18,Closed,Email / Microsoft 365,Low,Legal,J. Chen,72
+T-20417,2026-10-30 21:08,2026-10-30 22:56,Closed,Password / Account Lockout,Low,IT,IT Intern,72
+T-20538,2026-10-30 21:53,2026-11-01 01:23,Closed,New Hire Setup,Low,Communications,M. Okafor,72
+T-20519,2026-10-31 21:06,2026-11-01 03:48,Closed,Network / VPN,Medium,Membership,A. Rivera,24
+T-20012,2026-11-01 00:51,,In Progress,Printer / Peripheral,Low,Finance,IT Intern,72
+T-20547,2026-11-01 05:53,2026-11-01 13:17,Closed,Printer / Peripheral,Medium,Finance,IT Intern,24
+T-20498,2026-11-02 14:22,2026-11-02 16:46,Closed,Network / VPN,High,Communications,J. Chen,8
+T-20206,2026-11-02 17:02,2026-11-03 02:38,Closed,Printer / Peripheral,Low,Legal,IT Intern,72
+T-20011,2026-11-02 17:30,2026-11-02 19:48,Closed,Network / VPN,High,Legal,IT Intern,8
+T-20253,2026-11-02 23:59,2026-11-03 02:29,Closed,Printer / Peripheral,Low,HR,M. Okafor,72
+T-20286,2026-11-03 04:25,2026-11-03 05:37,Closed,Network / VPN,Medium,IT,IT Intern,24
+T-20437,2026-11-03 13:23,2026-11-04 08:53,Closed,Software Install / Licensing,Medium,Events,M. Okafor,24
+T-20434,2026-11-03 15:31,2026-11-04 08:25,Closed,New Hire Setup,Medium,Communications,IT Intern,24
+T-20536,2026-11-03 19:23,2026-11-03 20:05,Closed,Password / Account Lockout,Medium,Communications,A. Rivera,24
+T-20336,2026-11-04 10:42,2026-11-05 08:18,Closed,Software Install / Licensing,Medium,Legal,J. Chen,24
+T-20530,2026-11-04 20:01,2026-11-05 21:07,Closed,Offboarding,Low,Legal,A. Rivera,72
+T-20532,2026-11-04 21:49,2026-11-05 11:19,Closed,Network / VPN,Low,HR,J. Chen,72
+T-20470,2026-11-05 02:53,2026-11-05 10:29,Closed,Software Install / Licensing,Medium,HR,M. Okafor,24
+T-20382,2026-11-05 13:39,2026-11-05 18:03,Closed,Network / VPN,Medium,IT,IT Intern,24
+T-20520,2026-11-05 19:50,2026-11-06 00:50,Closed,Printer / Peripheral,Medium,Policy,A. Rivera,24
+T-20271,2026-11-05 19:55,2026-11-06 11:31,Closed,Software Install / Licensing,Low,Finance,IT Intern,72
+T-20544,2026-11-06 01:40,2026-11-06 08:04,Closed,Software Install / Licensing,High,Finance,J. Chen,8
+T-20566,2026-11-06 08:48,2026-11-07 05:12,Closed,Software Install / Licensing,Medium,Events,M. Okafor,24
+T-20285,2026-11-06 08:55,2026-11-06 13:49,Closed,Offboarding,Medium,Communications,A. Rivera,24
+T-20083,2026-11-06 10:29,2026-11-06 12:41,Closed,Email / Microsoft 365,Medium,Finance,M. Okafor,24
+T-20348,2026-11-06 13:16,2026-11-08 12:58,Closed,New Hire Setup,Low,IT,J. Chen,72
+T-20238,2026-11-06 15:39,2026-11-06 17:21,Closed,Password / Account Lockout,Low,Policy,J. Chen,72
+T-20227,2026-11-06 17:33,2026-11-07 19:21,Closed,Software Install / Licensing,Low,Communications,IT Intern,72
+T-20486,2026-11-06 20:47,2026-11-06 22:29,Closed,Email / Microsoft 365,Medium,Communications,M. Okafor,24
+T-20344,2026-11-06 21:27,2026-11-07 01:57,Closed,Teams / Video Conferencing,Low,HR,J. Chen,72
+T-20388,2026-11-06 23:41,2026-11-07 09:05,Closed,Email / Microsoft 365,Medium,Legal,A. Rivera,24
+T-20549,2026-11-08 09:49,2026-11-08 10:55,Closed,Printer / Peripheral,Medium,Communications,J. Chen,24
+T-20186,2026-11-08 14:08,2026-11-08 15:32,Closed,Printer / Peripheral,High,Policy,IT Intern,8
+T-20438,2026-11-09 13:38,2026-11-09 16:02,Closed,Email / Microsoft 365,Medium,Legal,IT Intern,24
+T-20460,2026-11-09 18:26,2026-11-09 20:50,Closed,Teams / Video Conferencing,High,Membership,J. Chen,8
+T-20140,2026-11-10 00:50,2026-11-14 00:20,Closed,Hardware Failure,Low,Communications,A. Rivera,72
+T-20424,2026-11-10 02:28,2026-11-10 08:58,Closed,Network / VPN,Low,HR,M. Okafor,72
+T-20593,2026-11-10 10:22,2026-11-10 15:52,Closed,Email / Microsoft 365,Medium,Communications,IT Intern,24
+T-20561,2026-11-11 14:00,2026-11-11 20:48,Closed,Network / VPN,Medium,Communications,M. Okafor,24
+T-20428,2026-11-12 05:53,2026-11-12 08:05,Closed,Network / VPN,Medium,Finance,M. Okafor,24
+T-20390,2026-11-13 00:45,2026-11-13 05:45,Closed,Printer / Peripheral,Low,Events,M. Okafor,72
+T-20358,2026-11-13 01:13,2026-11-13 03:31,Closed,Printer / Peripheral,Medium,Communications,A. Rivera,24
+T-20074,2026-11-13 03:55,2026-11-13 05:31,Closed,Password / Account Lockout,Medium,Policy,J. Chen,24
+T-20094,2026-11-13 06:41,2026-11-13 22:47,Closed,Network / VPN,Low,Policy,J. Chen,72
+T-20416,2026-11-13 06:49,2026-11-13 09:13,Closed,Password / Account Lockout,Low,Finance,IT Intern,72
+T-20360,2026-11-13 07:19,2026-11-13 16:43,Closed,Offboarding,Medium,Membership,A. Rivera,24
+T-20081,2026-11-13 09:19,2026-11-14 07:07,Closed,Offboarding,Low,Finance,M. Okafor,72
+T-20304,2026-11-13 09:47,2026-11-13 10:11,Closed,Password / Account Lockout,High,Membership,M. Okafor,8
+T-20571,2026-11-13 15:00,2026-11-13 18:18,Closed,Printer / Peripheral,Medium,Events,M. Okafor,24
+T-20096,2026-11-13 16:54,2026-11-14 09:48,Closed,Software Install / Licensing,Medium,HR,IT Intern,24
+T-20459,2026-11-13 17:22,2026-11-14 03:04,Closed,Offboarding,High,HR,IT Intern,8
+T-20103,2026-11-13 20:54,2026-11-13 23:00,Closed,Password / Account Lockout,Low,Communications,J. Chen,72
+T-20215,2026-11-13 21:17,2026-11-14 01:35,Closed,Email / Microsoft 365,High,Communications,IT Intern,8
+T-20220,2026-11-13 22:18,2026-11-14 01:42,Closed,Printer / Peripheral,High,Communications,M. Okafor,8
+T-20453,2026-11-13 22:56,2026-11-14 04:20,Closed,Network / VPN,Low,Legal,A. Rivera,72
+T-20069,2026-11-14 00:35,2026-11-15 04:05,Closed,Hardware Failure,Low,Events,A. Rivera,72
+T-20258,2026-11-14 09:16,2026-11-15 00:52,Closed,Hardware Failure,Critical,Membership,IT Intern,4
+T-20578,2026-11-14 22:31,2026-11-15 00:31,Closed,Password / Account Lockout,Medium,Legal,IT Intern,24
+T-20107,2026-11-15 01:36,2026-11-15 04:36,Closed,Email / Microsoft 365,High,HR,IT Intern,8
+T-20168,2026-11-16 10:25,2026-11-16 10:55,Closed,Password / Account Lockout,High,Communications,M. Okafor,8
+T-20299,2026-11-16 21:57,2026-11-20 16:27,Closed,Hardware Failure,Low,Membership,A. Rivera,72
+T-20320,2026-11-17 06:51,2026-11-17 07:51,Closed,Password / Account Lockout,High,IT,IT Intern,8
+T-20245,2026-11-17 11:14,2026-11-17 15:20,Closed,Software Install / Licensing,Medium,Policy,J. Chen,24
+T-20085,2026-11-17 11:16,2026-11-18 14:40,Closed,Hardware Failure,Low,IT,J. Chen,72
+T-20335,2026-11-17 18:32,2026-11-17 20:02,Closed,Teams / Video Conferencing,Medium,Legal,IT Intern,24
+T-20406,2026-11-18 06:00,2026-11-18 06:54,Closed,Email / Microsoft 365,High,HR,A. Rivera,8
+T-20172,2026-11-18 14:55,2026-11-19 00:55,Closed,Email / Microsoft 365,Medium,HR,J. Chen,24
+T-20133,2026-11-19 10:45,2026-11-23 01:57,Closed,Hardware Failure,Low,Finance,M. Okafor,72
+T-20600,2026-11-19 22:32,2026-11-19 23:32,Closed,Password / Account Lockout,Low,Communications,J. Chen,72
+T-20043,2026-11-20 02:24,2026-11-20 05:06,Closed,Printer / Peripheral,Medium,Communications,IT Intern,24
+T-20173,2026-11-20 05:08,2026-11-20 06:14,Closed,Password / Account Lockout,Medium,Finance,IT Intern,24
+T-20031,2026-11-20 05:37,2026-11-20 17:13,Closed,Software Install / Licensing,High,IT,A. Rivera,8
+T-20315,2026-11-20 08:40,2026-11-20 12:04,Closed,Software Install / Licensing,Low,Membership,A. Rivera,72
+T-20506,2026-11-20 09:43,2026-11-20 11:25,Closed,Password / Account Lockout,Medium,Finance,J. Chen,24
+T-20247,2026-11-20 12:23,2026-11-21 09:59,Closed,New Hire Setup,Medium,Legal,IT Intern,24
+T-20007,2026-11-20 13:43,2026-11-21 01:43,Closed,Email / Microsoft 365,Low,Communications,A. Rivera,72
+T-20268,2026-11-20 17:49,2026-11-20 20:01,Closed,Email / Microsoft 365,Low,HR,IT Intern,72
+T-20147,2026-11-20 21:12,2026-11-21 02:42,Closed,Network / VPN,Low,IT,A. Rivera,72
+T-20139,2026-11-20 21:42,2026-11-21 02:24,Closed,Network / VPN,Medium,HR,A. Rivera,24
+T-20242,2026-11-20 23:19,2026-11-21 01:01,Closed,Password / Account Lockout,Medium,HR,A. Rivera,24
+T-20427,2026-11-21 19:49,2026-11-22 00:13,Closed,Printer / Peripheral,Low,Membership,IT Intern,72
+T-20252,2026-11-23 11:00,2026-11-23 22:06,Closed,Email / Microsoft 365,Low,Membership,M. Okafor,72
+T-20342,2026-11-24 01:57,2026-11-24 02:33,Closed,Password / Account Lockout,Medium,HR,IT Intern,24
+T-20295,2026-11-24 23:49,2026-11-25 02:01,Closed,Email / Microsoft 365,Medium,Policy,A. Rivera,24
+T-20013,2026-11-24 23:50,2026-11-26 10:26,Closed,New Hire Setup,Medium,Finance,J. Chen,24
+T-20535,2026-11-26 00:11,2026-11-26 03:05,Closed,Teams / Video Conferencing,Low,Communications,J. Chen,72
+T-20624,2026-11-26 00:59,2026-11-26 08:11,Closed,Email / Microsoft 365,Medium,Communications,J. Chen,24
+T-20047,2026-11-26 05:43,2026-11-26 06:31,Closed,Printer / Peripheral,Medium,IT,A. Rivera,24
+T-20619,2026-11-26 22:58,,Open,Offboarding,Low,Finance,IT Intern,72
+T-20170,2026-11-27 02:05,2026-11-27 02:53,Closed,Password / Account Lockout,Medium,Events,A. Rivera,24
+T-20210,2026-11-27 02:08,,Open,New Hire Setup,Medium,Events,IT Intern,24
+T-20412,2026-11-27 06:00,2026-11-27 09:48,Closed,Teams / Video Conferencing,Medium,Communications,IT Intern,24
+T-20218,2026-11-27 08:27,2026-11-27 10:15,Closed,Password / Account Lockout,Medium,IT,J. Chen,24
+T-20466,2026-11-27 22:25,,Open,Email / Microsoft 365,High,Communications,A. Rivera,8
