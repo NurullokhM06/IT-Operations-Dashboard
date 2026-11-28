@@ -13,12 +13,12 @@ IT teams already have the data: ticket exports, AD account details and device in
 | Tab | What it shows | Questions it answers |
 |---|---|---|
 | **Overview** | Key numbers and a ranked "Needs attention" list with severity levels | What should IT work on today? |
-| **Help desk** | Volume by category/department, resolution time, SLA compliance, open-ticket queue | Where do tickets come from? Are we meeting SLAs? What would a KB article fix? |
+| **Help desk** | Volume by category/department, resolution time, SLA compliance, open ticket queue | Where do tickets come from? Are we meeting SLAs? What would a KB article fix? |
 | **Devices** | OS versions, device age, low disk, devices not seen recently; CSV export | Which devices need upgrades? What goes in next year's refresh budget? |
 | **Security audit** | Stale accounts, Domain Admins outside IT, passwords that never expire, disabled accounts with group access; downloadable audit report | Are we following least privilege? Is offboarding actually removing access? |
 | **Account lifecycle** | Monthly account changes, offboarding completion rate, incomplete offboardings | Is every departure fully offboarded? |
 
-Thresholds (stale account days, low-disk %, refresh age, supported OS versions) are constants at the top of `app.py` so they can match any organization's policy.
+Thresholds (stale account days, low disk %, refresh age, supported OS versions) are constants at the top of `app.py` so they can match any organization's policy.
 
 ## Screenshots
 
@@ -38,7 +38,7 @@ streamlit run app.py               # opens http://localhost:8501
 
 ## Use real data
 
-The sample data is for a fictional 120-person organization. To use real data, replace the CSVs in `data/` with files that use the same columns. Example PowerShell exports:
+The sample data is for a fictional 120 person organization. To use real data, replace the CSVs in `data/` with files that use the same columns. Example PowerShell exports:
 
 **AD users** → `data/ad_users.csv`
 ```powershell
@@ -87,6 +87,6 @@ $disk = Get-CimInstance Win32_LogicalDisk -Filter "DeviceID='C:'"
 Python, Streamlit, pandas, Plotly, PowerShell (data collection). Typeface: Public Sans (SIL Open Font License), bundled in `static/fonts`.
 
 ## Next steps
-- Connect to Microsoft Graph to pull Microsoft 365 / Entra ID sign-in data directly
+- Connect to Microsoft Graph to pull Microsoft 365 / Entra ID sign in data directly
 - Schedule the PowerShell exports to run nightly with Task Scheduler
 - Email a weekly summary of new findings to the IT team
